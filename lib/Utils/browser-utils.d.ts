@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 /* Elaina Baileys maintained distribution. Upstream notices and license are preserved in LICENSE and NOTICE.md. */
 export namespace Browsers {
     function ubuntu(browser: any): any[];
@@ -8,3 +9,8 @@ export namespace Browsers {
     function appropriate(browser: any): any[];
 }
 export function getPlatformId(browser: any): string;
+=======
+import type { BrowsersMap } from '../Types/index.js';
+export declare const Browsers: BrowsersMap;
+export declare const getPlatformId: (browser: string) => string;
+>>>>>>> origin/main

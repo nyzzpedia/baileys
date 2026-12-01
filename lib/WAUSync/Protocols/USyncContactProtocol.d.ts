@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 /* Elaina Baileys maintained distribution. Upstream notices and license are preserved in LICENSE and NOTICE.md. */
 export class USyncContactProtocol {
     name: string;
@@ -34,4 +35,14 @@ export class USyncContactProtocol {
         content?: undefined;
     };
     parser(node: any): boolean;
+=======
+import type { USyncQueryProtocol } from '../../Types/USync.js';
+import { type BinaryNode } from '../../WABinary/index.js';
+import { USyncUser } from '../USyncUser.js';
+export declare class USyncContactProtocol implements USyncQueryProtocol {
+    name: string;
+    getQueryElement(): BinaryNode;
+    getUserElement(user: USyncUser): BinaryNode;
+    parser(node: BinaryNode): boolean;
+>>>>>>> origin/main
 }

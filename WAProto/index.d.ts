@@ -1,4 +1,7 @@
+<<<<<<< HEAD
 /* Elaina Baileys maintained distribution. Upstream notices and license are preserved in LICENSE and NOTICE.md. */
+=======
+>>>>>>> origin/main
 import * as $protobuf from "protobufjs";
 import Long = require("long");
 export namespace proto {
@@ -29,8 +32,12 @@ export namespace proto {
 
     enum ADVEncryptionType {
         E2EE = 0,
+<<<<<<< HEAD
         HOSTED = 1,
         NON_E2EE = 2
+=======
+        HOSTED = 1
+>>>>>>> origin/main
     }
 
     interface IADVKeyIndexList {
@@ -149,7 +156,10 @@ export namespace proto {
             imageWdsIdentifier?: (string|null);
             imageTintColor?: (string|null);
             imageBackgroundColor?: (string|null);
+<<<<<<< HEAD
             cardTypeId?: (string|null);
+=======
+>>>>>>> origin/main
         }
 
         class AIHomeOption implements IAIHomeOption {
@@ -161,7 +171,10 @@ export namespace proto {
             public imageWdsIdentifier?: (string|null);
             public imageTintColor?: (string|null);
             public imageBackgroundColor?: (string|null);
+<<<<<<< HEAD
             public cardTypeId?: (string|null);
+=======
+>>>>>>> origin/main
             public static create(properties?: proto.AIHomeState.IAIHomeOption): proto.AIHomeState.AIHomeOption;
             public static encode(m: proto.AIHomeState.IAIHomeOption, w?: $protobuf.Writer): $protobuf.Writer;
             public static decode(r: ($protobuf.Reader|Uint8Array), l?: number): proto.AIHomeState.AIHomeOption;
@@ -177,13 +190,18 @@ export namespace proto {
                 PROMPT = 0,
                 CREATE_IMAGE = 1,
                 ANIMATE_PHOTO = 2,
+<<<<<<< HEAD
                 ANALYZE_FILE = 3,
                 COLLABORATE = 4,
                 OPEN_GREETING_CARD = 5
+=======
+                ANALYZE_FILE = 3
+>>>>>>> origin/main
             }
         }
     }
 
+<<<<<<< HEAD
     interface IAIMediaCollectionMessage {
         collectionId?: (string|null);
         expectedMediaCount?: (number|null);
@@ -240,6 +258,8 @@ export namespace proto {
         public static getTypeUrl(typeUrlPrefix?: string): string;
     }
 
+=======
+>>>>>>> origin/main
     interface IAIQueryFanout {
         messageKey?: (proto.IMessageKey|null);
         message?: (proto.IMessage|null);
@@ -598,7 +618,10 @@ export namespace proto {
     }
 
     interface IAIRichResponseMessage {
+<<<<<<< HEAD
         originalRecipientMetadata?: (proto.IAIRichResponseUnifiedResponse|null);
+=======
+>>>>>>> origin/main
         messageType?: (proto.AIRichResponseMessageType|null);
         submessages?: (proto.IAIRichResponseSubMessage[]|null);
         unifiedResponse?: (proto.IAIRichResponseUnifiedResponse|null);
@@ -606,7 +629,10 @@ export namespace proto {
     }
 
     class AIRichResponseMessage implements IAIRichResponseMessage {
+<<<<<<< HEAD
         public originalRecipientMetadata?: (proto.IAIRichResponseUnifiedResponse|null);
+=======
+>>>>>>> origin/main
         constructor(p?: proto.IAIRichResponseMessage);
         public messageType?: (proto.AIRichResponseMessageType|null);
         public submessages: proto.IAIRichResponseSubMessage[];
@@ -728,6 +754,7 @@ export namespace proto {
         public static getTypeUrl(typeUrlPrefix?: string): string;
     }
 
+<<<<<<< HEAD
     enum AISubscriptionRequestType {
         UNSPECIFIED = 0,
         THINK_HARD = 1,
@@ -751,6 +778,8 @@ export namespace proto {
         public static getTypeUrl(typeUrlPrefix?: string): string;
     }
 
+=======
+>>>>>>> origin/main
     interface IAIThreadInfo {
         serverInfo?: (proto.AIThreadInfo.IAIThreadServerInfo|null);
         clientInfo?: (proto.AIThreadInfo.IAIThreadClientInfo|null);
@@ -773,13 +802,19 @@ export namespace proto {
 
         interface IAIThreadClientInfo {
             type?: (proto.AIThreadInfo.AIThreadClientInfo.AIThreadType|null);
+<<<<<<< HEAD
             sourceChatJid?: (string|null);
+=======
+>>>>>>> origin/main
         }
 
         class AIThreadClientInfo implements IAIThreadClientInfo {
             constructor(p?: proto.AIThreadInfo.IAIThreadClientInfo);
             public type?: (proto.AIThreadInfo.AIThreadClientInfo.AIThreadType|null);
+<<<<<<< HEAD
             public sourceChatJid?: (string|null);
+=======
+>>>>>>> origin/main
             public static create(properties?: proto.AIThreadInfo.IAIThreadClientInfo): proto.AIThreadInfo.AIThreadClientInfo;
             public static encode(m: proto.AIThreadInfo.IAIThreadClientInfo, w?: $protobuf.Writer): $protobuf.Writer;
             public static decode(r: ($protobuf.Reader|Uint8Array), l?: number): proto.AIThreadInfo.AIThreadClientInfo;
@@ -794,8 +829,12 @@ export namespace proto {
             enum AIThreadType {
                 UNKNOWN = 0,
                 DEFAULT = 1,
+<<<<<<< HEAD
                 INCOGNITO = 2,
                 SIDE_CHAT = 3
+=======
+                INCOGNITO = 2
+>>>>>>> origin/main
             }
         }
 
@@ -897,7 +936,10 @@ export namespace proto {
     }
 
     interface IBizAccountLinkInfo {
+<<<<<<< HEAD
         whatsappAcctEmail?: (string|null);
+=======
+>>>>>>> origin/main
         whatsappBizAcctFbid?: (number|Long|null);
         whatsappAcctNumber?: (string|null);
         issueTime?: (number|Long|null);
@@ -906,7 +948,10 @@ export namespace proto {
     }
 
     class BizAccountLinkInfo implements IBizAccountLinkInfo {
+<<<<<<< HEAD
         public whatsappAcctEmail?: (string|null);
+=======
+>>>>>>> origin/main
         constructor(p?: proto.IBizAccountLinkInfo);
         public whatsappBizAcctFbid?: (number|Long|null);
         public whatsappAcctNumber?: (string|null);
@@ -1029,6 +1074,7 @@ export namespace proto {
         }
     }
 
+<<<<<<< HEAD
     interface IBotAgentDeepLinkMetadata {
         clientPublicKey?: (Uint8Array|null);
         token?: (string|null);
@@ -1059,6 +1105,28 @@ export namespace proto {
         public static decode(r: ($protobuf.Reader|Uint8Array), l?: number): proto.BotAgentMetadata;
         public static fromObject(d: { [k: string]: any }): proto.BotAgentMetadata;
         public static toObject(m: proto.BotAgentMetadata, o?: $protobuf.IConversionOptions): { [k: string]: any };
+=======
+    interface IBotAvatarMetadata {
+        sentiment?: (number|null);
+        behaviorGraph?: (string|null);
+        action?: (number|null);
+        intensity?: (number|null);
+        wordCount?: (number|null);
+    }
+
+    class BotAvatarMetadata implements IBotAvatarMetadata {
+        constructor(p?: proto.IBotAvatarMetadata);
+        public sentiment?: (number|null);
+        public behaviorGraph?: (string|null);
+        public action?: (number|null);
+        public intensity?: (number|null);
+        public wordCount?: (number|null);
+        public static create(properties?: proto.IBotAvatarMetadata): proto.BotAvatarMetadata;
+        public static encode(m: proto.IBotAvatarMetadata, w?: $protobuf.Writer): $protobuf.Writer;
+        public static decode(r: ($protobuf.Reader|Uint8Array), l?: number): proto.BotAvatarMetadata;
+        public static fromObject(d: { [k: string]: any }): proto.BotAvatarMetadata;
+        public static toObject(m: proto.BotAvatarMetadata, o?: $protobuf.IConversionOptions): { [k: string]: any };
+>>>>>>> origin/main
         public toJSON(): { [k: string]: any };
         public static getTypeUrl(typeUrlPrefix?: string): string;
     }
@@ -1131,6 +1199,7 @@ export namespace proto {
             RICH_RESPONSE_IN_APP_SURVEY = 46,
             AI_RESPONSE_MODEL_BRANDING = 47,
             SESSION_TRANSPARENCY_SYSTEM_MESSAGE = 48,
+<<<<<<< HEAD
             RICH_RESPONSE_UR_REASONING = 49,
             RICH_RESPONSE_UR_ZEITGEIST_CITATIONS = 50,
             RICH_RESPONSE_UR_ZEITGEIST_CAROUSEL = 51,
@@ -1192,6 +1261,9 @@ export namespace proto {
         enum DocumentPluginType {
             TEXT_EXTRACTION = 0,
             OCR_AND_IMAGES = 1
+=======
+            RICH_RESPONSE_UR_REASONING = 49
+>>>>>>> origin/main
         }
     }
 
@@ -1437,6 +1509,7 @@ export namespace proto {
         }
     }
 
+<<<<<<< HEAD
     interface IBotGroupMetadata {
         participantsMetadata?: (proto.IBotGroupParticipantMetadata[]|null);
     }
@@ -1472,12 +1545,19 @@ export namespace proto {
     interface IBotImagineMetadata {
         imagineType?: (proto.BotImagineMetadata.ImagineType|null);
         shortPrompt?: (string|null);
+=======
+    interface IBotImagineMetadata {
+        imagineType?: (proto.BotImagineMetadata.ImagineType|null);
+>>>>>>> origin/main
     }
 
     class BotImagineMetadata implements IBotImagineMetadata {
         constructor(p?: proto.IBotImagineMetadata);
         public imagineType?: (proto.BotImagineMetadata.ImagineType|null);
+<<<<<<< HEAD
         public shortPrompt?: (string|null);
+=======
+>>>>>>> origin/main
         public static create(properties?: proto.IBotImagineMetadata): proto.BotImagineMetadata;
         public static encode(m: proto.IBotImagineMetadata, w?: $protobuf.Writer): $protobuf.Writer;
         public static decode(r: ($protobuf.Reader|Uint8Array), l?: number): proto.BotImagineMetadata;
@@ -1498,6 +1578,7 @@ export namespace proto {
         }
     }
 
+<<<<<<< HEAD
     interface IBotInfrastructureDiagnostics {
         botBackend?: (proto.BotInfrastructureDiagnostics.BotBackend|null);
         toolsUsed?: (string[]|null);
@@ -1526,6 +1607,8 @@ export namespace proto {
         }
     }
 
+=======
+>>>>>>> origin/main
     interface IBotLinkedAccount {
         type?: (proto.BotLinkedAccount.BotLinkedAccountType|null);
     }
@@ -1661,12 +1744,18 @@ export namespace proto {
     }
 
     interface IBotMessageOrigin {
+<<<<<<< HEAD
         proactiveMessageCampaignId?: (string|null);
+=======
+>>>>>>> origin/main
         type?: (proto.BotMessageOrigin.BotMessageOriginType|null);
     }
 
     class BotMessageOrigin implements IBotMessageOrigin {
+<<<<<<< HEAD
         public proactiveMessageCampaignId?: (string|null);
+=======
+>>>>>>> origin/main
         constructor(p?: proto.IBotMessageOrigin);
         public type?: (proto.BotMessageOrigin.BotMessageOriginType|null);
         public static create(properties?: proto.IBotMessageOrigin): proto.BotMessageOrigin;
@@ -1720,8 +1809,12 @@ export namespace proto {
     }
 
     interface IBotMetadata {
+<<<<<<< HEAD
         responseStoppedByUser?: (boolean|null);
         botHistoryShareMetadata?: (proto.IBotHistoryShareMetadata|null);
+=======
+        avatarMetadata?: (proto.IBotAvatarMetadata|null);
+>>>>>>> origin/main
         personaId?: (string|null);
         pluginMetadata?: (proto.IBotPluginMetadata|null);
         suggestedPromptMetadata?: (proto.IBotSuggestedPromptMetadata|null);
@@ -1754,6 +1847,7 @@ export namespace proto {
         botThreadInfo?: (proto.IAIThreadInfo|null);
         regenerateMetadata?: (proto.IAIRegenerateMetadata|null);
         sessionTransparencyMetadata?: (proto.ISessionTransparencyMetadata|null);
+<<<<<<< HEAD
         botDocumentMessageMetadata?: (proto.IBotDocumentMessageMetadata|null);
         botGroupMetadata?: (proto.IBotGroupMetadata|null);
         botRenderingConfigMetadata?: (proto.IBotRenderingConfigMetadata|null);
@@ -1763,13 +1857,20 @@ export namespace proto {
         resolvedToolCallMetadata?: (proto.IBotResolvedToolCallMetadata|null);
         subscriptionUpsellMetadata?: (proto.IAISubscriptionUpsellMetadata|null);
         pttPromptMetadata?: (proto.IBotPttPromptMetadata|null);
+=======
+>>>>>>> origin/main
         internalMetadata?: (Uint8Array|null);
     }
 
     class BotMetadata implements IBotMetadata {
+<<<<<<< HEAD
         public responseStoppedByUser?: (boolean|null);
         public botHistoryShareMetadata?: (proto.IBotHistoryShareMetadata|null);
         constructor(p?: proto.IBotMetadata);
+=======
+        constructor(p?: proto.IBotMetadata);
+        public avatarMetadata?: (proto.IBotAvatarMetadata|null);
+>>>>>>> origin/main
         public personaId?: (string|null);
         public pluginMetadata?: (proto.IBotPluginMetadata|null);
         public suggestedPromptMetadata?: (proto.IBotSuggestedPromptMetadata|null);
@@ -1802,6 +1903,7 @@ export namespace proto {
         public botThreadInfo?: (proto.IAIThreadInfo|null);
         public regenerateMetadata?: (proto.IAIRegenerateMetadata|null);
         public sessionTransparencyMetadata?: (proto.ISessionTransparencyMetadata|null);
+<<<<<<< HEAD
         public botDocumentMessageMetadata?: (proto.IBotDocumentMessageMetadata|null);
         public botGroupMetadata?: (proto.IBotGroupMetadata|null);
         public botRenderingConfigMetadata?: (proto.IBotRenderingConfigMetadata|null);
@@ -1811,6 +1913,8 @@ export namespace proto {
         public resolvedToolCallMetadata?: (proto.IBotResolvedToolCallMetadata|null);
         public subscriptionUpsellMetadata?: (proto.IAISubscriptionUpsellMetadata|null);
         public pttPromptMetadata?: (proto.IBotPttPromptMetadata|null);
+=======
+>>>>>>> origin/main
         public internalMetadata?: (Uint8Array|null);
         public static create(properties?: proto.IBotMetadata): proto.BotMetadata;
         public static encode(m: proto.IBotMetadata, w?: $protobuf.Writer): $protobuf.Writer;
@@ -1860,6 +1964,7 @@ export namespace proto {
         ATTACHMENT_TRAY_1_ON_1_CHAT = 35,
         ATTACHMENT_TRAY_GROUP_CHAT = 36,
         ASK_META_AI_MEDIA_VIEWER_1ON1 = 37,
+<<<<<<< HEAD
         ASK_META_AI_MEDIA_VIEWER_GROUP = 38,
         MEDIA_PICKER_1_ON_1_CHAT = 39,
         MEDIA_PICKER_GROUP_CHAT = 40,
@@ -1870,6 +1975,9 @@ export namespace proto {
         GROUP_MEMBER = 54,
         CHATLIST_SEARCH = 55,
         NEW_CHAT_LIST = 56
+=======
+        ASK_META_AI_MEDIA_VIEWER_GROUP = 38
+>>>>>>> origin/main
     }
 
     interface IBotMetricsMetadata {
@@ -1902,13 +2010,19 @@ export namespace proto {
 
     interface IBotModeSelectionMetadata {
         mode?: (proto.BotModeSelectionMetadata.BotUserSelectionMode[]|null);
+<<<<<<< HEAD
         overrideMode?: (number[]|null);
+=======
+>>>>>>> origin/main
     }
 
     class BotModeSelectionMetadata implements IBotModeSelectionMetadata {
         constructor(p?: proto.IBotModeSelectionMetadata);
         public mode: proto.BotModeSelectionMetadata.BotUserSelectionMode[];
+<<<<<<< HEAD
         public overrideMode: number[];
+=======
+>>>>>>> origin/main
         public static create(properties?: proto.IBotModeSelectionMetadata): proto.BotModeSelectionMetadata;
         public static encode(m: proto.IBotModeSelectionMetadata, w?: $protobuf.Writer): $protobuf.Writer;
         public static decode(r: ($protobuf.Reader|Uint8Array), l?: number): proto.BotModeSelectionMetadata;
@@ -1921,8 +2035,13 @@ export namespace proto {
     namespace BotModeSelectionMetadata {
 
         enum BotUserSelectionMode {
+<<<<<<< HEAD
             DEFAULT_MODE = 0,
             THINK_HARD_MODE = 1
+=======
+            UNKNOWN_MODE = 0,
+            REASONING_MODE = 1
+>>>>>>> origin/main
         }
     }
 
@@ -1962,7 +2081,10 @@ export namespace proto {
     }
 
     interface IBotPluginMetadata {
+<<<<<<< HEAD
         pluginVersion?: (number|null);
+=======
+>>>>>>> origin/main
         provider?: (proto.BotPluginMetadata.SearchProvider|null);
         pluginType?: (proto.BotPluginMetadata.PluginType|null);
         thumbnailCdnUrl?: (string|null);
@@ -1978,7 +2100,10 @@ export namespace proto {
     }
 
     class BotPluginMetadata implements IBotPluginMetadata {
+<<<<<<< HEAD
         public pluginVersion?: (number|null);
+=======
+>>>>>>> origin/main
         constructor(p?: proto.IBotPluginMetadata);
         public provider?: (proto.BotPluginMetadata.SearchProvider|null);
         public pluginType?: (proto.BotPluginMetadata.PluginType|null);
@@ -2020,14 +2145,20 @@ export namespace proto {
     interface IBotProgressIndicatorMetadata {
         progressDescription?: (string|null);
         stepsMetadata?: (proto.BotProgressIndicatorMetadata.IBotPlanningStepMetadata[]|null);
+<<<<<<< HEAD
         estimatedCompletionTime?: (number|Long|null);
+=======
+>>>>>>> origin/main
     }
 
     class BotProgressIndicatorMetadata implements IBotProgressIndicatorMetadata {
         constructor(p?: proto.IBotProgressIndicatorMetadata);
         public progressDescription?: (string|null);
         public stepsMetadata: proto.BotProgressIndicatorMetadata.IBotPlanningStepMetadata[];
+<<<<<<< HEAD
         public estimatedCompletionTime?: (number|Long|null);
+=======
+>>>>>>> origin/main
         public static create(properties?: proto.IBotProgressIndicatorMetadata): proto.BotProgressIndicatorMetadata;
         public static encode(m: proto.IBotProgressIndicatorMetadata, w?: $protobuf.Writer): $protobuf.Writer;
         public static decode(r: ($protobuf.Reader|Uint8Array), l?: number): proto.BotProgressIndicatorMetadata;
@@ -2218,6 +2349,7 @@ export namespace proto {
         public static getTypeUrl(typeUrlPrefix?: string): string;
     }
 
+<<<<<<< HEAD
     interface IBotPttPromptMetadata {
         transcript?: (string|null);
     }
@@ -2234,6 +2366,8 @@ export namespace proto {
         public static getTypeUrl(typeUrlPrefix?: string): string;
     }
 
+=======
+>>>>>>> origin/main
     interface IBotQuotaMetadata {
         botFeatureQuotaMetadata?: (proto.BotQuotaMetadata.IBotFeatureQuotaMetadata[]|null);
     }
@@ -2323,6 +2457,7 @@ export namespace proto {
         }
     }
 
+<<<<<<< HEAD
     interface IBotRenderingConfigMetadata {
         bloksVersioningId?: (string|null);
         pixelDensity?: (number|null);
@@ -2341,6 +2476,8 @@ export namespace proto {
         public static getTypeUrl(typeUrlPrefix?: string): string;
     }
 
+=======
+>>>>>>> origin/main
     interface IBotRenderingMetadata {
         keywords?: (proto.BotRenderingMetadata.IKeyword[]|null);
     }
@@ -2378,6 +2515,7 @@ export namespace proto {
         }
     }
 
+<<<<<<< HEAD
     interface IBotResolvedToolCallMetadata {
         toolCallId?: (string|null);
         resolutionDataSerialized?: (string|null);
@@ -2396,6 +2534,8 @@ export namespace proto {
         public static getTypeUrl(typeUrlPrefix?: string): string;
     }
 
+=======
+>>>>>>> origin/main
     interface IBotSessionMetadata {
         sessionId?: (string|null);
         sessionSource?: (proto.BotSessionSource|null);
@@ -2421,8 +2561,12 @@ export namespace proto {
         USER_INPUT = 3,
         EMU_FLASH = 4,
         EMU_FLASH_FOLLOWUP = 5,
+<<<<<<< HEAD
         VOICE = 6,
         AI_HOME_SESSION = 7
+=======
+        VOICE = 6
+>>>>>>> origin/main
     }
 
     interface IBotSignatureVerificationMetadata {
@@ -2442,7 +2586,10 @@ export namespace proto {
     }
 
     interface IBotSignatureVerificationUseCaseProof {
+<<<<<<< HEAD
         certificateChainSki?: (proto.BotSignatureVerificationUseCaseProof.ICertificateSKI[]|null);
+=======
+>>>>>>> origin/main
         version?: (number|null);
         useCase?: (proto.BotSignatureVerificationUseCaseProof.BotSignatureUseCase|null);
         signature?: (Uint8Array|null);
@@ -2450,7 +2597,10 @@ export namespace proto {
     }
 
     class BotSignatureVerificationUseCaseProof implements IBotSignatureVerificationUseCaseProof {
+<<<<<<< HEAD
         public certificateChainSki?: (proto.BotSignatureVerificationUseCaseProof.ICertificateSKI[]|null);
+=======
+>>>>>>> origin/main
         constructor(p?: proto.IBotSignatureVerificationUseCaseProof);
         public version?: (number|null);
         public useCase?: (proto.BotSignatureVerificationUseCaseProof.BotSignatureUseCase|null);
@@ -2466,6 +2616,7 @@ export namespace proto {
     }
 
     namespace BotSignatureVerificationUseCaseProof {
+<<<<<<< HEAD
         interface ICertificateSKI {
             useCase?: (number|null);
             ski?: (Uint8Array|null);
@@ -2493,6 +2644,12 @@ export namespace proto {
             WA_BOT_MSG = 1,
             WA_TEE_BOT_MSG = 2,
             P2P_PILLS = 3
+=======
+
+        enum BotSignatureUseCase {
+            UNSPECIFIED = 0,
+            WA_BOT_MSG = 1
+>>>>>>> origin/main
         }
     }
 
@@ -2680,6 +2837,7 @@ export namespace proto {
     }
 
     namespace CallLogRecord {
+<<<<<<< HEAD
         interface IGuestInfo {
             pushName?: (string|null);
         }
@@ -2698,6 +2856,8 @@ export namespace proto {
         }
 
 
+=======
+>>>>>>> origin/main
 
         enum CallResult {
             CONNECTED = 0,
@@ -2720,13 +2880,19 @@ export namespace proto {
         }
 
         interface IParticipantInfo {
+<<<<<<< HEAD
             guestInfo?: (proto.CallLogRecord.IGuestInfo|null);
+=======
+>>>>>>> origin/main
             userJid?: (string|null);
             callResult?: (proto.CallLogRecord.CallResult|null);
         }
 
         class ParticipantInfo implements IParticipantInfo {
+<<<<<<< HEAD
             public guestInfo?: (proto.CallLogRecord.IGuestInfo|null);
+=======
+>>>>>>> origin/main
             constructor(p?: proto.CallLogRecord.IParticipantInfo);
             public userJid?: (string|null);
             public callResult?: (proto.CallLogRecord.CallResult|null);
@@ -2969,6 +3135,7 @@ export namespace proto {
     }
 
     interface IClientPairingProps {
+<<<<<<< HEAD
         companionAddPeerPayload?: (Uint8Array|null);
         isBotJidDbMigrated?: (boolean|null);
         isChatDbLidMigrated?: (boolean|null);
@@ -2981,12 +3148,23 @@ export namespace proto {
     class ClientPairingProps implements IClientPairingProps {
         public companionAddPeerPayload?: (Uint8Array|null);
         public isBotJidDbMigrated?: (boolean|null);
+=======
+        isChatDbLidMigrated?: (boolean|null);
+        isSyncdPureLidSession?: (boolean|null);
+        isSyncdSnapshotRecoveryEnabled?: (boolean|null);
+    }
+
+    class ClientPairingProps implements IClientPairingProps {
+>>>>>>> origin/main
         constructor(p?: proto.IClientPairingProps);
         public isChatDbLidMigrated?: (boolean|null);
         public isSyncdPureLidSession?: (boolean|null);
         public isSyncdSnapshotRecoveryEnabled?: (boolean|null);
+<<<<<<< HEAD
         public isHsThumbnailSyncEnabled?: (boolean|null);
         public subscriptionSyncPayload?: (Uint8Array|null);
+=======
+>>>>>>> origin/main
         public static create(properties?: proto.IClientPairingProps): proto.ClientPairingProps;
         public static encode(m: proto.IClientPairingProps, w?: $protobuf.Writer): $protobuf.Writer;
         public static decode(r: ($protobuf.Reader|Uint8Array), l?: number): proto.ClientPairingProps;
@@ -2997,7 +3175,10 @@ export namespace proto {
     }
 
     interface IClientPayload {
+<<<<<<< HEAD
         messageSts?: (number|Long|null);
+=======
+>>>>>>> origin/main
         username?: (number|Long|null);
         passive?: (boolean|null);
         userAgent?: (proto.ClientPayload.IUserAgent|null);
@@ -3032,12 +3213,18 @@ export namespace proto {
         paaLink?: (boolean|null);
         preacksCount?: (number|null);
         processingQueueSize?: (number|null);
+<<<<<<< HEAD
         pairedPeripherals?: (string[]|null);
         testIsolationId?: (Uint8Array|null);
     }
 
     class ClientPayload implements IClientPayload {
         public messageSts?: (number|Long|null);
+=======
+    }
+
+    class ClientPayload implements IClientPayload {
+>>>>>>> origin/main
         constructor(p?: proto.IClientPayload);
         public username?: (number|Long|null);
         public passive?: (boolean|null);
@@ -3073,8 +3260,11 @@ export namespace proto {
         public paaLink?: (boolean|null);
         public preacksCount?: (number|null);
         public processingQueueSize?: (number|null);
+<<<<<<< HEAD
         public pairedPeripherals: string[];
         public testIsolationId?: (Uint8Array|null);
+=======
+>>>>>>> origin/main
         public static create(properties?: proto.IClientPayload): proto.ClientPayload;
         public static encode(m: proto.IClientPayload, w?: $protobuf.Writer): $protobuf.Writer;
         public static decode(r: ($protobuf.Reader|Uint8Array), l?: number): proto.ClientPayload;
@@ -3145,9 +3335,13 @@ export namespace proto {
                 HARDCODED = 2,
                 OVERRIDE = 3,
                 FALLBACK = 4,
+<<<<<<< HEAD
                 MNS = 5,
                 MNS_SECONDARY = 6,
                 SOCKS_PROXY = 7
+=======
+                MNS = 5
+>>>>>>> origin/main
             }
         }
 
@@ -3237,7 +3431,10 @@ export namespace proto {
             deviceExpId?: (string|null);
             deviceType?: (proto.ClientPayload.UserAgent.DeviceType|null);
             deviceModelType?: (string|null);
+<<<<<<< HEAD
             distributionChannel?: (proto.ClientPayload.UserAgent.DistributionChannel|null);
+=======
+>>>>>>> origin/main
         }
 
         class UserAgent implements IUserAgent {
@@ -3258,7 +3455,10 @@ export namespace proto {
             public deviceExpId?: (string|null);
             public deviceType?: (proto.ClientPayload.UserAgent.DeviceType|null);
             public deviceModelType?: (string|null);
+<<<<<<< HEAD
             public distributionChannel?: (proto.ClientPayload.UserAgent.DistributionChannel|null);
+=======
+>>>>>>> origin/main
             public static create(properties?: proto.ClientPayload.IUserAgent): proto.ClientPayload.UserAgent;
             public static encode(m: proto.ClientPayload.IUserAgent, w?: $protobuf.Writer): $protobuf.Writer;
             public static decode(r: ($protobuf.Reader|Uint8Array), l?: number): proto.ClientPayload.UserAgent;
@@ -3302,6 +3502,7 @@ export namespace proto {
                 VR = 4
             }
 
+<<<<<<< HEAD
             enum DistributionChannel {
                 APPSTORE = 0,
                 WEBSITE = 1,
@@ -3309,6 +3510,8 @@ export namespace proto {
                 INTERNAL = 3
             }
 
+=======
+>>>>>>> origin/main
             enum Platform {
                 ANDROID = 0,
                 IOS = 1,
@@ -3363,8 +3566,11 @@ export namespace proto {
             version?: (string|null);
             webdPayload?: (proto.ClientPayload.WebInfo.IWebdPayload|null);
             webSubPlatform?: (proto.ClientPayload.WebInfo.WebSubPlatform|null);
+<<<<<<< HEAD
             browser?: (string|null);
             browserVersion?: (string|null);
+=======
+>>>>>>> origin/main
         }
 
         class WebInfo implements IWebInfo {
@@ -3373,8 +3579,11 @@ export namespace proto {
             public version?: (string|null);
             public webdPayload?: (proto.ClientPayload.WebInfo.IWebdPayload|null);
             public webSubPlatform?: (proto.ClientPayload.WebInfo.WebSubPlatform|null);
+<<<<<<< HEAD
             public browser?: (string|null);
             public browserVersion?: (string|null);
+=======
+>>>>>>> origin/main
             public static create(properties?: proto.ClientPayload.IWebInfo): proto.ClientPayload.WebInfo;
             public static encode(m: proto.ClientPayload.IWebInfo, w?: $protobuf.Writer): $protobuf.Writer;
             public static decode(r: ($protobuf.Reader|Uint8Array), l?: number): proto.ClientPayload.WebInfo;
@@ -3515,11 +3724,14 @@ export namespace proto {
     }
 
     interface IContextInfo {
+<<<<<<< HEAD
         sourceExperienceId?: (number|null);
         partnerDeepLinkToken?: (string|null);
         instagramThreadLink?: (proto.ContextInfo.IInstagramThreadLink|null);
         aiProvenance?: (proto.IAIProvenance|null);
         experienceIds?: (number[]|null);
+=======
+>>>>>>> origin/main
         stanzaId?: (string|null);
         participant?: (string|null);
         quotedMessage?: (proto.IMessage|null);
@@ -3575,6 +3787,7 @@ export namespace proto {
         nonJidMentions?: (number|null);
         quotedType?: (proto.ContextInfo.QuotedType|null);
         botMessageSharingInfo?: (proto.IBotMessageSharingInfo|null);
+<<<<<<< HEAD
         isSpoiler?: (boolean|null);
         mediaDomainInfo?: (proto.IMediaDomainInfo|null);
         partiallySelectedContent?: (proto.ContextInfo.IPartiallySelectedContent|null);
@@ -3590,6 +3803,11 @@ export namespace proto {
         public instagramThreadLink?: (proto.ContextInfo.IInstagramThreadLink|null);
         public aiProvenance?: (proto.IAIProvenance|null);
         public experienceIds: number[];
+=======
+    }
+
+    class ContextInfo implements IContextInfo {
+>>>>>>> origin/main
         constructor(p?: proto.IContextInfo);
         public stanzaId?: (string|null);
         public participant?: (string|null);
@@ -3646,6 +3864,7 @@ export namespace proto {
         public nonJidMentions?: (number|null);
         public quotedType?: (proto.ContextInfo.QuotedType|null);
         public botMessageSharingInfo?: (proto.IBotMessageSharingInfo|null);
+<<<<<<< HEAD
         public isSpoiler?: (boolean|null);
         public mediaDomainInfo?: (proto.IMediaDomainInfo|null);
         public partiallySelectedContent?: (proto.ContextInfo.IPartiallySelectedContent|null);
@@ -3653,6 +3872,8 @@ export namespace proto {
         public crossAppSource?: (proto.ContextInfo.CrossAppSource|null);
         public businessInteractionPills?: (proto.ContextInfo.IBusinessInteractionPills|null);
         public posterStatusId?: (string|null);
+=======
+>>>>>>> origin/main
         public static create(properties?: proto.IContextInfo): proto.ContextInfo;
         public static encode(m: proto.IContextInfo, w?: $protobuf.Writer): $protobuf.Writer;
         public static decode(r: ($protobuf.Reader|Uint8Array), l?: number): proto.ContextInfo;
@@ -3663,6 +3884,7 @@ export namespace proto {
     }
 
     namespace ContextInfo {
+<<<<<<< HEAD
         interface IInstagramThreadLink {
             url?: (string|null);
         }
@@ -3681,6 +3903,8 @@ export namespace proto {
         }
 
 
+=======
+>>>>>>> origin/main
 
         interface IAdReplyInfo {
             advertiserName?: (string|null);
@@ -3713,6 +3937,7 @@ export namespace proto {
             }
         }
 
+<<<<<<< HEAD
         interface IBusinessInteractionPills {
             unauthenticatedBusinessMetadata?: (proto.ContextInfo.BusinessInteractionPills.IUnauthenticatedBusinessMetadata|null);
             businessJid?: (string|null);
@@ -3830,6 +4055,8 @@ export namespace proto {
             }
         }
 
+=======
+>>>>>>> origin/main
         interface IBusinessMessageForwardInfo {
             businessOwnerJid?: (string|null);
         }
@@ -3846,12 +4073,15 @@ export namespace proto {
             public static getTypeUrl(typeUrlPrefix?: string): string;
         }
 
+<<<<<<< HEAD
         enum CrossAppSource {
             CROSS_APP_SOURCE_UNKNOWN = 0,
             CROSS_APP_SOURCE_INSTAGRAM = 1,
             CROSS_APP_SOURCE_FACEBOOK = 2
         }
 
+=======
+>>>>>>> origin/main
         interface IDataSharingContext {
             showMmDisclosure?: (boolean|null);
             encryptedSignalTokenConsented?: (string|null);
@@ -3907,6 +4137,7 @@ export namespace proto {
         }
 
         interface IExternalAdReplyInfo {
+<<<<<<< HEAD
             ctwaPromoAdgroupId?: (string|null);
             containsCtwaPromo?: (boolean|null);
             ctwaPromoAdEntryId?: (string|null);
@@ -3916,6 +4147,8 @@ export namespace proto {
             ctwaPromoSchemaVersion?: (number|null);
             productId?: (string|null);
             containsCtwaFlowsAutoLabel?: (boolean|null);
+=======
+>>>>>>> origin/main
             title?: (string|null);
             body?: (string|null);
             mediaType?: (proto.ContextInfo.ExternalAdReplyInfo.MediaType|null);
@@ -3943,6 +4176,7 @@ export namespace proto {
             adType?: (proto.ContextInfo.ExternalAdReplyInfo.AdType|null);
             wtwaWebsiteUrl?: (string|null);
             adPreviewUrl?: (string|null);
+<<<<<<< HEAD
             containsCtwaFlowsAutoReply?: (boolean|null);
             agmThumbnailStrategy?: (number|null);
             agmTitleStrategy?: (number|null);
@@ -3960,6 +4194,11 @@ export namespace proto {
             public ctwaPromoSchemaVersion?: (number|null);
             public productId?: (string|null);
             public containsCtwaFlowsAutoLabel?: (boolean|null);
+=======
+        }
+
+        class ExternalAdReplyInfo implements IExternalAdReplyInfo {
+>>>>>>> origin/main
             constructor(p?: proto.ContextInfo.IExternalAdReplyInfo);
             public title?: (string|null);
             public body?: (string|null);
@@ -3988,11 +4227,14 @@ export namespace proto {
             public adType?: (proto.ContextInfo.ExternalAdReplyInfo.AdType|null);
             public wtwaWebsiteUrl?: (string|null);
             public adPreviewUrl?: (string|null);
+<<<<<<< HEAD
             public containsCtwaFlowsAutoReply?: (boolean|null);
             public agmThumbnailStrategy?: (number|null);
             public agmTitleStrategy?: (number|null);
             public agmSubtitleStrategy?: (number|null);
             public agmHeaderInteractionStrategy?: (number|null);
+=======
+>>>>>>> origin/main
             public static create(properties?: proto.ContextInfo.IExternalAdReplyInfo): proto.ContextInfo.ExternalAdReplyInfo;
             public static encode(m: proto.ContextInfo.IExternalAdReplyInfo, w?: $protobuf.Writer): $protobuf.Writer;
             public static decode(r: ($protobuf.Reader|Uint8Array), l?: number): proto.ContextInfo.ExternalAdReplyInfo;
@@ -4055,7 +4297,10 @@ export namespace proto {
             newsletterName?: (string|null);
             contentType?: (proto.ContextInfo.ForwardedNewsletterMessageInfo.ContentType|null);
             accessibilityText?: (string|null);
+<<<<<<< HEAD
             profileName?: (string|null);
+=======
+>>>>>>> origin/main
         }
 
         class ForwardedNewsletterMessageInfo implements IForwardedNewsletterMessageInfo {
@@ -4065,7 +4310,10 @@ export namespace proto {
             public newsletterName?: (string|null);
             public contentType?: (proto.ContextInfo.ForwardedNewsletterMessageInfo.ContentType|null);
             public accessibilityText?: (string|null);
+<<<<<<< HEAD
             public profileName?: (string|null);
+=======
+>>>>>>> origin/main
             public static create(properties?: proto.ContextInfo.IForwardedNewsletterMessageInfo): proto.ContextInfo.ForwardedNewsletterMessageInfo;
             public static encode(m: proto.ContextInfo.IForwardedNewsletterMessageInfo, w?: $protobuf.Writer): $protobuf.Writer;
             public static decode(r: ($protobuf.Reader|Uint8Array), l?: number): proto.ContextInfo.ForwardedNewsletterMessageInfo;
@@ -4096,6 +4344,7 @@ export namespace proto {
             HEVC_VIDEO_CHILD = 8
         }
 
+<<<<<<< HEAD
         interface IPartiallySelectedContent {
             text?: (string|null);
         }
@@ -4112,6 +4361,8 @@ export namespace proto {
             public static getTypeUrl(typeUrlPrefix?: string): string;
         }
 
+=======
+>>>>>>> origin/main
         interface IQuestionReplyQuotedMessage {
             serverQuestionId?: (number|null);
             quotedQuestion?: (proto.IMessage|null);
@@ -4146,6 +4397,7 @@ export namespace proto {
         }
 
         interface IStatusAudienceMetadata {
+<<<<<<< HEAD
             orgId?: (string|null);
             audienceType?: (proto.ContextInfo.StatusAudienceMetadata.AudienceType|null);
             listName?: (string|null);
@@ -4158,6 +4410,14 @@ export namespace proto {
             public audienceType?: (proto.ContextInfo.StatusAudienceMetadata.AudienceType|null);
             public listName?: (string|null);
             public listEmoji?: (string|null);
+=======
+            audienceType?: (proto.ContextInfo.StatusAudienceMetadata.AudienceType|null);
+        }
+
+        class StatusAudienceMetadata implements IStatusAudienceMetadata {
+            constructor(p?: proto.ContextInfo.IStatusAudienceMetadata);
+            public audienceType?: (proto.ContextInfo.StatusAudienceMetadata.AudienceType|null);
+>>>>>>> origin/main
             public static create(properties?: proto.ContextInfo.IStatusAudienceMetadata): proto.ContextInfo.StatusAudienceMetadata;
             public static encode(m: proto.ContextInfo.IStatusAudienceMetadata, w?: $protobuf.Writer): $protobuf.Writer;
             public static decode(r: ($protobuf.Reader|Uint8Array), l?: number): proto.ContextInfo.StatusAudienceMetadata;
@@ -4204,9 +4464,12 @@ export namespace proto {
     }
 
     interface IConversation {
+<<<<<<< HEAD
         acp2HistoryWithheld?: (boolean|null);
         acp2Setting?: (proto.IACP2Setting|null);
         identityVerification?: (proto.IIdentityVerificationState|null);
+=======
+>>>>>>> origin/main
         id?: (string|null);
         messages?: (proto.IHistorySyncMsg[]|null);
         newJid?: (string|null);
@@ -4261,6 +4524,7 @@ export namespace proto {
         limitSharingTrigger?: (proto.LimitSharing.TriggerType|null);
         limitSharingInitiatedByMe?: (boolean|null);
         maibaAiThreadEnabled?: (boolean|null);
+<<<<<<< HEAD
         isMarketingMessageThread?: (boolean|null);
         isSenderNewAccount?: (boolean|null);
         afterReadDuration?: (number|null);
@@ -4275,6 +4539,11 @@ export namespace proto {
         public acp2HistoryWithheld?: (boolean|null);
         public acp2Setting?: (proto.IACP2Setting|null);
         public identityVerification?: (proto.IIdentityVerificationState|null);
+=======
+    }
+
+    class Conversation implements IConversation {
+>>>>>>> origin/main
         constructor(p?: proto.IConversation);
         public id: string;
         public messages: proto.IHistorySyncMsg[];
@@ -4330,6 +4599,7 @@ export namespace proto {
         public limitSharingTrigger?: (proto.LimitSharing.TriggerType|null);
         public limitSharingInitiatedByMe?: (boolean|null);
         public maibaAiThreadEnabled?: (boolean|null);
+<<<<<<< HEAD
         public isMarketingMessageThread?: (boolean|null);
         public isSenderNewAccount?: (boolean|null);
         public afterReadDuration?: (number|null);
@@ -4338,6 +4608,8 @@ export namespace proto {
         public appealUpdateTime?: (number|Long|null);
         public authAgentParentCompanyName?: (string|null);
         public authAgentObaPhoneNumber?: (string|null);
+=======
+>>>>>>> origin/main
         public static create(properties?: proto.IConversation): proto.Conversation;
         public static encode(m: proto.IConversation, w?: $protobuf.Writer): $protobuf.Writer;
         public static decode(r: ($protobuf.Reader|Uint8Array), l?: number): proto.Conversation;
@@ -4352,6 +4624,7 @@ export namespace proto {
         enum EndOfHistoryTransferType {
             COMPLETE_BUT_MORE_MESSAGES_REMAIN_ON_PRIMARY = 0,
             COMPLETE_AND_NO_MORE_MESSAGE_REMAIN_ON_PRIMARY = 1,
+<<<<<<< HEAD
             COMPLETE_ON_DEMAND_SYNC_BUT_MORE_MSG_REMAIN_ON_PRIMARY = 2,
             COMPLETE_ON_DEMAND_SYNC_WITH_MORE_MSG_ON_PRIMARY_BUT_NO_ACCESS = 3
         }
@@ -4361,10 +4634,14 @@ export namespace proto {
             APPEAL_IN_REVIEW = 1,
             APPEAL_APPROVED = 2,
             APPEAL_REJECTED = 3
+=======
+            COMPLETE_ON_DEMAND_SYNC_BUT_MORE_MSG_REMAIN_ON_PRIMARY = 2
+>>>>>>> origin/main
         }
     }
 
     interface IDeviceCapabilities {
+<<<<<<< HEAD
         bizAiWebOnboarding?: (proto.DeviceCapabilities.IBizAiWebOnboarding|null);
         hostWriteMutationSupport?: (proto.DeviceCapabilities.IHostWriteMutationSupport|null);
         reverseHistorySync?: (proto.DeviceCapabilities.IReverseHistorySync|null);
@@ -4372,11 +4649,14 @@ export namespace proto {
         aiFbidMigration?: (proto.DeviceCapabilities.IAiFbidMigration|null);
         bizAiSettingsSync?: (proto.DeviceCapabilities.IBizAiSettingsSync|null);
         contactRefresh?: (proto.DeviceCapabilities.IContactRefresh|null);
+=======
+>>>>>>> origin/main
         chatLockSupportLevel?: (proto.DeviceCapabilities.ChatLockSupportLevel|null);
         lidMigration?: (proto.DeviceCapabilities.ILIDMigration|null);
         businessBroadcast?: (proto.DeviceCapabilities.IBusinessBroadcast|null);
         userHasAvatar?: (proto.DeviceCapabilities.IUserHasAvatar|null);
         memberNameTagPrimarySupport?: (proto.DeviceCapabilities.MemberNameTagPrimarySupport|null);
+<<<<<<< HEAD
         aiThread?: (proto.DeviceCapabilities.IAiThread|null);
     }
 
@@ -4388,13 +4668,21 @@ export namespace proto {
         public aiFbidMigration?: (proto.DeviceCapabilities.IAiFbidMigration|null);
         public bizAiSettingsSync?: (proto.DeviceCapabilities.IBizAiSettingsSync|null);
         public contactRefresh?: (proto.DeviceCapabilities.IContactRefresh|null);
+=======
+    }
+
+    class DeviceCapabilities implements IDeviceCapabilities {
+>>>>>>> origin/main
         constructor(p?: proto.IDeviceCapabilities);
         public chatLockSupportLevel?: (proto.DeviceCapabilities.ChatLockSupportLevel|null);
         public lidMigration?: (proto.DeviceCapabilities.ILIDMigration|null);
         public businessBroadcast?: (proto.DeviceCapabilities.IBusinessBroadcast|null);
         public userHasAvatar?: (proto.DeviceCapabilities.IUserHasAvatar|null);
         public memberNameTagPrimarySupport?: (proto.DeviceCapabilities.MemberNameTagPrimarySupport|null);
+<<<<<<< HEAD
         public aiThread?: (proto.DeviceCapabilities.IAiThread|null);
+=======
+>>>>>>> origin/main
         public static create(properties?: proto.IDeviceCapabilities): proto.DeviceCapabilities;
         public static encode(m: proto.IDeviceCapabilities, w?: $protobuf.Writer): $protobuf.Writer;
         public static decode(r: ($protobuf.Reader|Uint8Array), l?: number): proto.DeviceCapabilities;
@@ -4405,6 +4693,7 @@ export namespace proto {
     }
 
     namespace DeviceCapabilities {
+<<<<<<< HEAD
         interface IBizAiWebOnboarding {
             version?: (number|null);
         }
@@ -4580,6 +4869,16 @@ export namespace proto {
             public campaignSyncEnabled?: (boolean|null);
             public insightsSyncEnabled?: (boolean|null);
             public recipientLimit?: (number|null);
+=======
+
+        interface IBusinessBroadcast {
+            importListEnabled?: (boolean|null);
+        }
+
+        class BusinessBroadcast implements IBusinessBroadcast {
+            constructor(p?: proto.DeviceCapabilities.IBusinessBroadcast);
+            public importListEnabled?: (boolean|null);
+>>>>>>> origin/main
             public static create(properties?: proto.DeviceCapabilities.IBusinessBroadcast): proto.DeviceCapabilities.BusinessBroadcast;
             public static encode(m: proto.DeviceCapabilities.IBusinessBroadcast, w?: $protobuf.Writer): $protobuf.Writer;
             public static decode(r: ($protobuf.Reader|Uint8Array), l?: number): proto.DeviceCapabilities.BusinessBroadcast;
@@ -4733,10 +5032,13 @@ export namespace proto {
         }
 
         interface IHistorySyncConfig {
+<<<<<<< HEAD
             supportOmittedConversationMetadata?: (boolean|null);
             supportOmittedConversationIndex?: (boolean|null);
             supportUniversalReachChat?: (boolean|null);
             supportNewsletter?: (boolean|null);
+=======
+>>>>>>> origin/main
             fullSyncDaysLimit?: (number|null);
             fullSyncSizeMbLimit?: (number|null);
             storageQuotaMb?: (number|null);
@@ -4756,6 +5058,7 @@ export namespace proto {
             supportGuestChat?: (boolean|null);
             completeOnDemandReady?: (boolean|null);
             thumbnailSyncDaysLimit?: (number|null);
+<<<<<<< HEAD
             initialSyncMaxMessagesPerChat?: (number|null);
             supportManusHistory?: (boolean|null);
             supportHatchHistory?: (boolean|null);
@@ -4768,6 +5071,11 @@ export namespace proto {
             public supportOmittedConversationIndex?: (boolean|null);
             public supportUniversalReachChat?: (boolean|null);
             public supportNewsletter?: (boolean|null);
+=======
+        }
+
+        class HistorySyncConfig implements IHistorySyncConfig {
+>>>>>>> origin/main
             constructor(p?: proto.DeviceProps.IHistorySyncConfig);
             public fullSyncDaysLimit?: (number|null);
             public fullSyncSizeMbLimit?: (number|null);
@@ -4788,11 +5096,14 @@ export namespace proto {
             public supportGuestChat?: (boolean|null);
             public completeOnDemandReady?: (boolean|null);
             public thumbnailSyncDaysLimit?: (number|null);
+<<<<<<< HEAD
             public initialSyncMaxMessagesPerChat?: (number|null);
             public supportManusHistory?: (boolean|null);
             public supportHatchHistory?: (boolean|null);
             public supportedBotChannelFbids: string[];
             public supportInlineContacts?: (boolean|null);
+=======
+>>>>>>> origin/main
             public static create(properties?: proto.DeviceProps.IHistorySyncConfig): proto.DeviceProps.HistorySyncConfig;
             public static encode(m: proto.DeviceProps.IHistorySyncConfig, w?: $protobuf.Writer): $protobuf.Writer;
             public static decode(r: ($protobuf.Reader|Uint8Array), l?: number): proto.DeviceProps.HistorySyncConfig;
@@ -5192,8 +5503,12 @@ export namespace proto {
             INJECTED = 1,
             INJECTED_PARTIAL = 2,
             INJECTION_FAILED = 3,
+<<<<<<< HEAD
             INJECTION_FAILED_NO_RETRY = 4,
             DEDUPED = 5
+=======
+            INJECTION_FAILED_NO_RETRY = 4
+>>>>>>> origin/main
         }
     }
 
@@ -5262,6 +5577,7 @@ export namespace proto {
         }
     }
 
+<<<<<<< HEAD
     interface IGroupRootKeyShare {
         keys?: (proto.IGroupRootKeyShareEntry[]|null);
     }
@@ -5300,6 +5616,8 @@ export namespace proto {
         public static getTypeUrl(typeUrlPrefix?: string): string;
     }
 
+=======
+>>>>>>> origin/main
     interface IHandshakeMessage {
         clientHello?: (proto.HandshakeMessage.IClientHello|null);
         serverHello?: (proto.HandshakeMessage.IServerHello|null);
@@ -5326,8 +5644,11 @@ export namespace proto {
             "static"?: (Uint8Array|null);
             payload?: (Uint8Array|null);
             extendedCiphertext?: (Uint8Array|null);
+<<<<<<< HEAD
             paddedBytes?: (Uint8Array|null);
             simulateXxkemFs?: (boolean|null);
+=======
+>>>>>>> origin/main
         }
 
         class ClientFinish implements IClientFinish {
@@ -5335,8 +5656,11 @@ export namespace proto {
             public static?: (Uint8Array|null);
             public payload?: (Uint8Array|null);
             public extendedCiphertext?: (Uint8Array|null);
+<<<<<<< HEAD
             public paddedBytes?: (Uint8Array|null);
             public simulateXxkemFs?: (boolean|null);
+=======
+>>>>>>> origin/main
             public static create(properties?: proto.HandshakeMessage.IClientFinish): proto.HandshakeMessage.ClientFinish;
             public static encode(m: proto.HandshakeMessage.IClientFinish, w?: $protobuf.Writer): $protobuf.Writer;
             public static decode(r: ($protobuf.Reader|Uint8Array), l?: number): proto.HandshakeMessage.ClientFinish;
@@ -5352,11 +5676,14 @@ export namespace proto {
             payload?: (Uint8Array|null);
             useExtended?: (boolean|null);
             extendedCiphertext?: (Uint8Array|null);
+<<<<<<< HEAD
             paddedBytes?: (Uint8Array|null);
             sendServerHelloPaddedBytes?: (boolean|null);
             simulateXxkemFs?: (boolean|null);
             pqMode?: (proto.HandshakeMessage.HandshakePqMode|null);
             extendedEphemeral?: (Uint8Array|null);
+=======
+>>>>>>> origin/main
         }
 
         class ClientHello implements IClientHello {
@@ -5366,11 +5693,14 @@ export namespace proto {
             public payload?: (Uint8Array|null);
             public useExtended?: (boolean|null);
             public extendedCiphertext?: (Uint8Array|null);
+<<<<<<< HEAD
             public paddedBytes?: (Uint8Array|null);
             public sendServerHelloPaddedBytes?: (boolean|null);
             public simulateXxkemFs?: (boolean|null);
             public pqMode?: (proto.HandshakeMessage.HandshakePqMode|null);
             public extendedEphemeral?: (Uint8Array|null);
+=======
+>>>>>>> origin/main
             public static create(properties?: proto.HandshakeMessage.IClientHello): proto.HandshakeMessage.ClientHello;
             public static encode(m: proto.HandshakeMessage.IClientHello, w?: $protobuf.Writer): $protobuf.Writer;
             public static decode(r: ($protobuf.Reader|Uint8Array), l?: number): proto.HandshakeMessage.ClientHello;
@@ -5380,6 +5710,7 @@ export namespace proto {
             public static getTypeUrl(typeUrlPrefix?: string): string;
         }
 
+<<<<<<< HEAD
         enum HandshakePqMode {
             HANDSHAKE_PQ_MODE_UNKNOWN = 0,
             XXKEM = 1,
@@ -5392,13 +5723,18 @@ export namespace proto {
             IKKEM_2 = 8
         }
 
+=======
+>>>>>>> origin/main
         interface IServerHello {
             ephemeral?: (Uint8Array|null);
             "static"?: (Uint8Array|null);
             payload?: (Uint8Array|null);
             extendedStatic?: (Uint8Array|null);
+<<<<<<< HEAD
             paddingBytes?: (Uint8Array|null);
             extendedCiphertext?: (Uint8Array|null);
+=======
+>>>>>>> origin/main
         }
 
         class ServerHello implements IServerHello {
@@ -5407,8 +5743,11 @@ export namespace proto {
             public static?: (Uint8Array|null);
             public payload?: (Uint8Array|null);
             public extendedStatic?: (Uint8Array|null);
+<<<<<<< HEAD
             public paddingBytes?: (Uint8Array|null);
             public extendedCiphertext?: (Uint8Array|null);
+=======
+>>>>>>> origin/main
             public static create(properties?: proto.HandshakeMessage.IServerHello): proto.HandshakeMessage.ServerHello;
             public static encode(m: proto.HandshakeMessage.IServerHello, w?: $protobuf.Writer): $protobuf.Writer;
             public static decode(r: ($protobuf.Reader|Uint8Array), l?: number): proto.HandshakeMessage.ServerHello;
@@ -5419,6 +5758,7 @@ export namespace proto {
         }
     }
 
+<<<<<<< HEAD
     interface IHatchMetadataSync {
         data?: (Uint8Array|null);
         timestampMs?: (number|Long|null);
@@ -5445,6 +5785,9 @@ export namespace proto {
         favoriteStickers?: (proto.IStickerMetadata[]|null);
         omittedConversations?: (proto.IRecoverableHistoryConversation[]|null);
         omittedConversationsProvided?: (boolean|null);
+=======
+    interface IHistorySync {
+>>>>>>> origin/main
         syncType?: (proto.HistorySync.HistorySyncType|null);
         conversations?: (proto.IConversation[]|null);
         statusV3Messages?: (proto.IWebMessageInfo[]|null);
@@ -5462,6 +5805,7 @@ export namespace proto {
         companionMetaNonce?: (string|null);
         shareableChatIdentifierEncryptionKey?: (Uint8Array|null);
         accounts?: (proto.IAccount[]|null);
+<<<<<<< HEAD
         nctSalt?: (Uint8Array|null);
         inlineContacts?: (proto.IInlineContact[]|null);
         inlineContactsProvided?: (boolean|null);
@@ -5473,6 +5817,11 @@ export namespace proto {
         public favoriteStickers?: (proto.IStickerMetadata[]|null);
         public omittedConversations?: (proto.IRecoverableHistoryConversation[]|null);
         public omittedConversationsProvided?: (boolean|null);
+=======
+    }
+
+    class HistorySync implements IHistorySync {
+>>>>>>> origin/main
         constructor(p?: proto.IHistorySync);
         public syncType: proto.HistorySync.HistorySyncType;
         public conversations: proto.IConversation[];
@@ -5491,9 +5840,12 @@ export namespace proto {
         public companionMetaNonce?: (string|null);
         public shareableChatIdentifierEncryptionKey?: (Uint8Array|null);
         public accounts: proto.IAccount[];
+<<<<<<< HEAD
         public nctSalt?: (Uint8Array|null);
         public inlineContacts: proto.IInlineContact[];
         public inlineContactsProvided?: (boolean|null);
+=======
+>>>>>>> origin/main
         public static create(properties?: proto.IHistorySync): proto.HistorySync;
         public static encode(m: proto.IHistorySync, w?: $protobuf.Writer): $protobuf.Writer;
         public static decode(r: ($protobuf.Reader|Uint8Array), l?: number): proto.HistorySync;
@@ -5601,7 +5953,10 @@ export namespace proto {
         }
 
         interface IHydratedURLButton {
+<<<<<<< HEAD
             webviewInteraction?: (boolean|null);
+=======
+>>>>>>> origin/main
             displayText?: (string|null);
             url?: (string|null);
             consentedUsersUrl?: (string|null);
@@ -5609,7 +5964,10 @@ export namespace proto {
         }
 
         class HydratedURLButton implements IHydratedURLButton {
+<<<<<<< HEAD
             public webviewInteraction?: (boolean|null);
+=======
+>>>>>>> origin/main
             constructor(p?: proto.HydratedTemplateButton.IHydratedURLButton);
             public displayText?: (string|null);
             public url?: (string|null);
@@ -5670,7 +6028,10 @@ export namespace proto {
         privacyStatementFull?: (string|null);
         privacyStatementParts?: (proto.InThreadSurveyMetadata.IInThreadSurveyPrivacyStatementPart[]|null);
         feedbackToastText?: (string|null);
+<<<<<<< HEAD
         startQuestionIndex?: (number|null);
+=======
+>>>>>>> origin/main
     }
 
     class InThreadSurveyMetadata implements IInThreadSurveyMetadata {
@@ -5692,7 +6053,10 @@ export namespace proto {
         public privacyStatementFull?: (string|null);
         public privacyStatementParts: proto.InThreadSurveyMetadata.IInThreadSurveyPrivacyStatementPart[];
         public feedbackToastText?: (string|null);
+<<<<<<< HEAD
         public startQuestionIndex?: (number|null);
+=======
+>>>>>>> origin/main
         public static create(properties?: proto.IInThreadSurveyMetadata): proto.InThreadSurveyMetadata;
         public static encode(m: proto.IInThreadSurveyMetadata, w?: $protobuf.Writer): $protobuf.Writer;
         public static decode(r: ($protobuf.Reader|Uint8Array), l?: number): proto.InThreadSurveyMetadata;
@@ -5763,6 +6127,7 @@ export namespace proto {
         }
     }
 
+<<<<<<< HEAD
     interface IInlineContact {
         pnJid?: (string|null);
         lidJid?: (string|null);
@@ -5787,6 +6152,8 @@ export namespace proto {
         public static getTypeUrl(typeUrlPrefix?: string): string;
     }
 
+=======
+>>>>>>> origin/main
     interface IInteractiveAnnotation {
         polygonVertices?: (proto.IPoint[]|null);
         shouldSkipConfirmation?: (boolean|null);
@@ -6075,6 +6442,7 @@ export namespace proto {
         public static getTypeUrl(typeUrlPrefix?: string): string;
     }
 
+<<<<<<< HEAD
     interface IMediaDomainInfo {
         mediaKeyDomain?: (proto.MediaKeyDomain|null);
         e2EeMediaKey?: (Uint8Array|null);
@@ -6099,6 +6467,8 @@ export namespace proto {
         MEDIA_KEY_DOMAIN_NON_E2EE = 2
     }
 
+=======
+>>>>>>> origin/main
     interface IMediaNotifyMessage {
         expressPathUrl?: (string|null);
         fileEncSha256?: (Uint8Array|null);
@@ -6176,6 +6546,7 @@ export namespace proto {
     }
 
     interface IMessage {
+<<<<<<< HEAD
         instantImageMessage?: (proto.Message.IImageMessage|null);
         requestLocationMessage?: (proto.Message.IRequestLocationMessage|null);
         requestLocationUpdateMessage?: (proto.Message.IRequestLocationUpdateMessage|null);
@@ -6183,6 +6554,8 @@ export namespace proto {
         audioStickerMessage?: (proto.Message.IFutureProofMessage|null);
         acp2SettingMessage?: (proto.Message.IFutureProofMessage|null);
         newsletterFollowerInviteMessage?: (proto.Message.INewsletterFollowerInviteMessage|null);
+=======
+>>>>>>> origin/main
         conversation?: (string|null);
         senderKeyDistributionMessage?: (proto.Message.ISenderKeyDistributionMessage|null);
         imageMessage?: (proto.Message.IImageMessage|null);
@@ -6278,6 +6651,7 @@ export namespace proto {
         pollCreationMessageV5?: (proto.Message.IPollCreationMessage|null);
         newsletterFollowerInviteMessageV2?: (proto.Message.INewsletterFollowerInviteMessage|null);
         pollResultSnapshotMessageV3?: (proto.Message.IPollResultSnapshotMessage|null);
+<<<<<<< HEAD
         newsletterAdminProfileMessage?: (proto.Message.IFutureProofMessage|null);
         newsletterAdminProfileMessageV2?: (proto.Message.IFutureProofMessage|null);
         spoilerMessage?: (proto.Message.IFutureProofMessage|null);
@@ -6305,6 +6679,11 @@ export namespace proto {
         public audioStickerMessage?: (proto.Message.IFutureProofMessage|null);
         public acp2SettingMessage?: (proto.Message.IFutureProofMessage|null);
         public newsletterFollowerInviteMessage?: (proto.Message.INewsletterFollowerInviteMessage|null);
+=======
+    }
+
+    class Message implements IMessage {
+>>>>>>> origin/main
         constructor(p?: proto.IMessage);
         public conversation?: (string|null);
         public senderKeyDistributionMessage?: (proto.Message.ISenderKeyDistributionMessage|null);
@@ -6401,6 +6780,7 @@ export namespace proto {
         public pollCreationMessageV5?: (proto.Message.IPollCreationMessage|null);
         public newsletterFollowerInviteMessageV2?: (proto.Message.INewsletterFollowerInviteMessage|null);
         public pollResultSnapshotMessageV3?: (proto.Message.IPollResultSnapshotMessage|null);
+<<<<<<< HEAD
         public newsletterAdminProfileMessage?: (proto.Message.IFutureProofMessage|null);
         public newsletterAdminProfileMessageV2?: (proto.Message.IFutureProofMessage|null);
         public spoilerMessage?: (proto.Message.IFutureProofMessage|null);
@@ -6418,6 +6798,8 @@ export namespace proto {
         public statusLinkPreviewMetadata?: (proto.Message.IStatusLinkPreviewMetadata|null);
         public botPlatformRegistrationSuccessMessage?: (proto.Message.IFutureProofMessage|null);
         public newsletterScheduledMessage?: (proto.Message.IFutureProofMessage|null);
+=======
+>>>>>>> origin/main
         public static create(properties?: proto.IMessage): proto.Message;
         public static encode(m: proto.IMessage, w?: $protobuf.Writer): $protobuf.Writer;
         public static decode(r: ($protobuf.Reader|Uint8Array), l?: number): proto.Message;
@@ -6428,6 +6810,7 @@ export namespace proto {
     }
 
     namespace Message {
+<<<<<<< HEAD
         interface ICoexConnectionDescriptor {
             providerId?: (number|Long|null);
             product?: (string|null);
@@ -6603,13 +6986,20 @@ export namespace proto {
 
         interface IAlbumMessage {
             caption?: (string|null);
+=======
+
+        interface IAlbumMessage {
+>>>>>>> origin/main
             expectedImageCount?: (number|null);
             expectedVideoCount?: (number|null);
             contextInfo?: (proto.IContextInfo|null);
         }
 
         class AlbumMessage implements IAlbumMessage {
+<<<<<<< HEAD
             public caption?: (string|null);
+=======
+>>>>>>> origin/main
             constructor(p?: proto.Message.IAlbumMessage);
             public expectedImageCount?: (number|null);
             public expectedVideoCount?: (number|null);
@@ -6764,6 +7154,10 @@ export namespace proto {
             backgroundArgb?: (number|null);
             viewOnce?: (boolean|null);
             accessibilityLabel?: (string|null);
+<<<<<<< HEAD
+=======
+            mediaKeyDomain?: (proto.Message.MediaKeyDomain|null);
+>>>>>>> origin/main
         }
 
         class AudioMessage implements IAudioMessage {
@@ -6784,6 +7178,10 @@ export namespace proto {
             public backgroundArgb?: (number|null);
             public viewOnce?: (boolean|null);
             public accessibilityLabel?: (string|null);
+<<<<<<< HEAD
+=======
+            public mediaKeyDomain?: (proto.Message.MediaKeyDomain|null);
+>>>>>>> origin/main
             public static create(properties?: proto.Message.IAudioMessage): proto.Message.AudioMessage;
             public static encode(m: proto.Message.IAudioMessage, w?: $protobuf.Writer): $protobuf.Writer;
             public static decode(r: ($protobuf.Reader|Uint8Array), l?: number): proto.Message.AudioMessage;
@@ -6969,7 +7367,10 @@ export namespace proto {
         }
 
         interface ICall {
+<<<<<<< HEAD
             callReason?: (string|null);
+=======
+>>>>>>> origin/main
             callKey?: (Uint8Array|null);
             conversionSource?: (string|null);
             conversionData?: (Uint8Array|null);
@@ -6979,12 +7380,18 @@ export namespace proto {
             contextInfo?: (proto.IContextInfo|null);
             nativeFlowCallButtonPayload?: (string|null);
             deeplinkPayload?: (string|null);
+<<<<<<< HEAD
             messageContextInfo?: (proto.IMessageContextInfo|null);
             callEntryPoint?: (number|null);
         }
 
         class Call implements ICall {
             public callReason?: (string|null);
+=======
+        }
+
+        class Call implements ICall {
+>>>>>>> origin/main
             constructor(p?: proto.Message.ICall);
             public callKey?: (Uint8Array|null);
             public conversionSource?: (string|null);
@@ -6995,8 +7402,11 @@ export namespace proto {
             public contextInfo?: (proto.IContextInfo|null);
             public nativeFlowCallButtonPayload?: (string|null);
             public deeplinkPayload?: (string|null);
+<<<<<<< HEAD
             public messageContextInfo?: (proto.IMessageContextInfo|null);
             public callEntryPoint?: (number|null);
+=======
+>>>>>>> origin/main
             public static create(properties?: proto.Message.ICall): proto.Message.Call;
             public static encode(m: proto.Message.ICall, w?: $protobuf.Writer): $protobuf.Writer;
             public static decode(r: ($protobuf.Reader|Uint8Array), l?: number): proto.Message.Call;
@@ -7102,6 +7512,7 @@ export namespace proto {
             public static getTypeUrl(typeUrlPrefix?: string): string;
         }
 
+<<<<<<< HEAD
         interface IChatCustomImageWallpaper {
             directPath?: (string|null);
             mediaKey?: (Uint8Array|null);
@@ -7219,6 +7630,8 @@ export namespace proto {
             public static getTypeUrl(typeUrlPrefix?: string): string;
         }
 
+=======
+>>>>>>> origin/main
         interface ICloudAPIThreadControlNotification {
             status?: (proto.Message.CloudAPIThreadControlNotification.CloudAPIThreadControl|null);
             senderNotificationTimestampMs?: (number|Long|null);
@@ -7250,8 +7663,12 @@ export namespace proto {
             enum CloudAPIThreadControl {
                 UNKNOWN = 0,
                 CONTROL_PASSED = 1,
+<<<<<<< HEAD
                 CONTROL_TAKEN = 2,
                 INFO = 3
+=======
+                CONTROL_TAKEN = 2
+>>>>>>> origin/main
             }
 
             interface ICloudAPIThreadControlNotificationContent {
@@ -7291,6 +7708,7 @@ export namespace proto {
             public static getTypeUrl(typeUrlPrefix?: string): string;
         }
 
+<<<<<<< HEAD
         interface IConditionalRevealMessage {
             encPayload?: (Uint8Array|null);
             encIv?: (Uint8Array|null);
@@ -7321,11 +7739,16 @@ export namespace proto {
             }
         }
 
+=======
+>>>>>>> origin/main
         interface IContactMessage {
             displayName?: (string|null);
             vcard?: (string|null);
             contextInfo?: (proto.IContextInfo|null);
+<<<<<<< HEAD
             isSelfContact?: (boolean|null);
+=======
+>>>>>>> origin/main
         }
 
         class ContactMessage implements IContactMessage {
@@ -7333,7 +7756,10 @@ export namespace proto {
             public displayName?: (string|null);
             public vcard?: (string|null);
             public contextInfo?: (proto.IContextInfo|null);
+<<<<<<< HEAD
             public isSelfContact?: (boolean|null);
+=======
+>>>>>>> origin/main
             public static create(properties?: proto.Message.IContactMessage): proto.Message.ContactMessage;
             public static encode(m: proto.Message.IContactMessage, w?: $protobuf.Writer): $protobuf.Writer;
             public static decode(r: ($protobuf.Reader|Uint8Array), l?: number): proto.Message.ContactMessage;
@@ -7421,6 +7847,10 @@ export namespace proto {
             thumbnailWidth?: (number|null);
             caption?: (string|null);
             accessibilityLabel?: (string|null);
+<<<<<<< HEAD
+=======
+            mediaKeyDomain?: (proto.Message.MediaKeyDomain|null);
+>>>>>>> origin/main
         }
 
         class DocumentMessage implements IDocumentMessage {
@@ -7446,6 +7876,10 @@ export namespace proto {
             public thumbnailWidth?: (number|null);
             public caption?: (string|null);
             public accessibilityLabel?: (string|null);
+<<<<<<< HEAD
+=======
+            public mediaKeyDomain?: (proto.Message.MediaKeyDomain|null);
+>>>>>>> origin/main
             public static create(properties?: proto.Message.IDocumentMessage): proto.Message.DocumentMessage;
             public static encode(m: proto.Message.IDocumentMessage, w?: $protobuf.Writer): $protobuf.Writer;
             public static decode(r: ($protobuf.Reader|Uint8Array), l?: number): proto.Message.DocumentMessage;
@@ -7515,6 +7949,7 @@ export namespace proto {
             public static getTypeUrl(typeUrlPrefix?: string): string;
         }
 
+<<<<<<< HEAD
         interface IEventInviteMessage {
             status?: (number|null);
             coverImageHandle?: (string|null);
@@ -7555,6 +7990,8 @@ export namespace proto {
             public static getTypeUrl(typeUrlPrefix?: string): string;
         }
 
+=======
+>>>>>>> origin/main
         interface IEventMessage {
             contextInfo?: (proto.IContextInfo|null);
             isCanceled?: (boolean|null);
@@ -7731,6 +8168,7 @@ export namespace proto {
             }
         }
 
+<<<<<<< HEAD
         interface IFullHistorySyncOnDemandConfig {
             historyFromTimestamp?: (number|Long|null);
             historyDurationDays?: (number|null);
@@ -7762,6 +8200,15 @@ export namespace proto {
             public requestId?: (string|null);
             public businessProduct?: (string|null);
             public opaqueClientData?: (Uint8Array|null);
+=======
+        interface IFullHistorySyncOnDemandRequestMetadata {
+            requestId?: (string|null);
+        }
+
+        class FullHistorySyncOnDemandRequestMetadata implements IFullHistorySyncOnDemandRequestMetadata {
+            constructor(p?: proto.Message.IFullHistorySyncOnDemandRequestMetadata);
+            public requestId?: (string|null);
+>>>>>>> origin/main
             public static create(properties?: proto.Message.IFullHistorySyncOnDemandRequestMetadata): proto.Message.FullHistorySyncOnDemandRequestMetadata;
             public static encode(m: proto.Message.IFullHistorySyncOnDemandRequestMetadata, w?: $protobuf.Writer): $protobuf.Writer;
             public static decode(r: ($protobuf.Reader|Uint8Array), l?: number): proto.Message.FullHistorySyncOnDemandRequestMetadata;
@@ -8088,6 +8535,10 @@ export namespace proto {
             annotations?: (proto.IInteractiveAnnotation[]|null);
             imageSourceType?: (proto.Message.ImageMessage.ImageSourceType|null);
             accessibilityLabel?: (string|null);
+<<<<<<< HEAD
+=======
+            mediaKeyDomain?: (proto.Message.MediaKeyDomain|null);
+>>>>>>> origin/main
             qrUrl?: (string|null);
         }
 
@@ -8122,6 +8573,10 @@ export namespace proto {
             public annotations: proto.IInteractiveAnnotation[];
             public imageSourceType?: (proto.Message.ImageMessage.ImageSourceType|null);
             public accessibilityLabel?: (string|null);
+<<<<<<< HEAD
+=======
+            public mediaKeyDomain?: (proto.Message.MediaKeyDomain|null);
+>>>>>>> origin/main
             public qrUrl?: (string|null);
             public static create(properties?: proto.Message.IImageMessage): proto.Message.ImageMessage;
             public static encode(m: proto.Message.IImageMessage, w?: $protobuf.Writer): $protobuf.Writer;
@@ -8158,6 +8613,7 @@ export namespace proto {
             public static getTypeUrl(typeUrlPrefix?: string): string;
         }
 
+<<<<<<< HEAD
         enum InsightDeliveryState {
             SENT = 0,
             DELIVERED = 1,
@@ -8166,11 +8622,16 @@ export namespace proto {
             QUICK_REPLIED = 4
         }
 
+=======
+>>>>>>> origin/main
         interface IInteractiveMessage {
             header?: (proto.Message.InteractiveMessage.IHeader|null);
             body?: (proto.Message.InteractiveMessage.IBody|null);
             footer?: (proto.Message.InteractiveMessage.IFooter|null);
+<<<<<<< HEAD
             bloksWidget?: (proto.Message.InteractiveMessage.IBloksWidget|null);
+=======
+>>>>>>> origin/main
             contextInfo?: (proto.IContextInfo|null);
             urlTrackingMap?: (proto.IUrlTrackingMap|null);
             shopStorefrontMessage?: (proto.Message.InteractiveMessage.IShopMessage|null);
@@ -8184,7 +8645,10 @@ export namespace proto {
             public header?: (proto.Message.InteractiveMessage.IHeader|null);
             public body?: (proto.Message.InteractiveMessage.IBody|null);
             public footer?: (proto.Message.InteractiveMessage.IFooter|null);
+<<<<<<< HEAD
             public bloksWidget?: (proto.Message.InteractiveMessage.IBloksWidget|null);
+=======
+>>>>>>> origin/main
             public contextInfo?: (proto.IContextInfo|null);
             public urlTrackingMap?: (proto.IUrlTrackingMap|null);
             public shopStorefrontMessage?: (proto.Message.InteractiveMessage.IShopMessage|null);
@@ -8203,6 +8667,7 @@ export namespace proto {
 
         namespace InteractiveMessage {
 
+<<<<<<< HEAD
             interface IBloksWidget {
                 uuid?: (string|null);
                 data?: (string|null);
@@ -8225,6 +8690,8 @@ export namespace proto {
                 public static getTypeUrl(typeUrlPrefix?: string): string;
             }
 
+=======
+>>>>>>> origin/main
             interface IBody {
                 text?: (string|null);
             }
@@ -8315,7 +8782,10 @@ export namespace proto {
                 title?: (string|null);
                 subtitle?: (string|null);
                 hasMediaAttachment?: (boolean|null);
+<<<<<<< HEAD
                 bloksWidget?: (proto.Message.InteractiveMessage.IBloksWidget|null);
+=======
+>>>>>>> origin/main
                 documentMessage?: (proto.Message.IDocumentMessage|null);
                 imageMessage?: (proto.Message.IImageMessage|null);
                 jpegThumbnail?: (Uint8Array|null);
@@ -8329,7 +8799,10 @@ export namespace proto {
                 public title?: (string|null);
                 public subtitle?: (string|null);
                 public hasMediaAttachment?: (boolean|null);
+<<<<<<< HEAD
                 public bloksWidget?: (proto.Message.InteractiveMessage.IBloksWidget|null);
+=======
+>>>>>>> origin/main
                 public documentMessage?: (proto.Message.IDocumentMessage|null);
                 public imageMessage?: (proto.Message.IImageMessage|null);
                 public jpegThumbnail?: (Uint8Array|null);
@@ -8871,6 +9344,10 @@ export namespace proto {
             mediaKeyTimestamp?: (number|Long|null);
             thumbnailHeight?: (number|null);
             thumbnailWidth?: (number|null);
+<<<<<<< HEAD
+=======
+            mediaKeyDomain?: (proto.Message.MediaKeyDomain|null);
+>>>>>>> origin/main
         }
 
         class MMSThumbnailMetadata implements IMMSThumbnailMetadata {
@@ -8882,6 +9359,10 @@ export namespace proto {
             public mediaKeyTimestamp?: (number|Long|null);
             public thumbnailHeight?: (number|null);
             public thumbnailWidth?: (number|null);
+<<<<<<< HEAD
+=======
+            public mediaKeyDomain?: (proto.Message.MediaKeyDomain|null);
+>>>>>>> origin/main
             public static create(properties?: proto.Message.IMMSThumbnailMetadata): proto.Message.MMSThumbnailMetadata;
             public static encode(m: proto.Message.IMMSThumbnailMetadata, w?: $protobuf.Writer): $protobuf.Writer;
             public static decode(r: ($protobuf.Reader|Uint8Array), l?: number): proto.Message.MMSThumbnailMetadata;
@@ -8891,6 +9372,17 @@ export namespace proto {
             public static getTypeUrl(typeUrlPrefix?: string): string;
         }
 
+<<<<<<< HEAD
+=======
+        enum MediaKeyDomain {
+            UNSET = 0,
+            E2EE_CHAT = 1,
+            STATUS = 2,
+            CAPI = 3,
+            BOT = 4
+        }
+
+>>>>>>> origin/main
         interface IMessageHistoryBundle {
             mimetype?: (string|null);
             fileSha256?: (Uint8Array|null);
@@ -8922,6 +9414,7 @@ export namespace proto {
         }
 
         interface IMessageHistoryMetadata {
+<<<<<<< HEAD
             includesChatTheme?: (boolean|null);
             historyReceivers?: (string[]|null);
             oldestMessageTimestampInWindow?: (number|Long|null);
@@ -8938,6 +9431,18 @@ export namespace proto {
             public messageCount?: (number|Long|null);
             public nonHistoryReceivers: string[];
             public oldestMessageTimestampInBundle?: (number|Long|null);
+=======
+            historyReceivers?: (string[]|null);
+            oldestMessageTimestamp?: (number|Long|null);
+            messageCount?: (number|Long|null);
+        }
+
+        class MessageHistoryMetadata implements IMessageHistoryMetadata {
+            constructor(p?: proto.Message.IMessageHistoryMetadata);
+            public historyReceivers: string[];
+            public oldestMessageTimestamp?: (number|Long|null);
+            public messageCount?: (number|Long|null);
+>>>>>>> origin/main
             public static create(properties?: proto.Message.IMessageHistoryMetadata): proto.Message.MessageHistoryMetadata;
             public static encode(m: proto.Message.IMessageHistoryMetadata, w?: $protobuf.Writer): $protobuf.Writer;
             public static decode(r: ($protobuf.Reader|Uint8Array), l?: number): proto.Message.MessageHistoryMetadata;
@@ -8948,13 +9453,19 @@ export namespace proto {
         }
 
         interface IMessageHistoryNotice {
+<<<<<<< HEAD
             botHistoryShareSyncMetadata?: (proto.Message.IBotHistoryShareSyncMetadata|null);
+=======
+>>>>>>> origin/main
             contextInfo?: (proto.IContextInfo|null);
             messageHistoryMetadata?: (proto.Message.IMessageHistoryMetadata|null);
         }
 
         class MessageHistoryNotice implements IMessageHistoryNotice {
+<<<<<<< HEAD
             public botHistoryShareSyncMetadata?: (proto.Message.IBotHistoryShareSyncMetadata|null);
+=======
+>>>>>>> origin/main
             constructor(p?: proto.Message.IMessageHistoryNotice);
             public contextInfo?: (proto.IContextInfo|null);
             public messageHistoryMetadata?: (proto.Message.IMessageHistoryMetadata|null);
@@ -9075,6 +9586,7 @@ export namespace proto {
         }
 
         interface IPaymentExtendedMetadata {
+<<<<<<< HEAD
             messageParamsJson?: (string|null);
             type?: (number|null);
             platform?: (string|null);
@@ -9085,6 +9597,18 @@ export namespace proto {
             constructor(p?: proto.Message.IPaymentExtendedMetadata);
             public type?: (number|null);
             public platform?: (string|null);
+=======
+            type?: (number|null);
+            platform?: (string|null);
+            messageParamsJson?: (string|null);
+        }
+
+        class PaymentExtendedMetadata implements IPaymentExtendedMetadata {
+            constructor(p?: proto.Message.IPaymentExtendedMetadata);
+            public type?: (number|null);
+            public platform?: (string|null);
+            public messageParamsJson?: (string|null);
+>>>>>>> origin/main
             public static create(properties?: proto.Message.IPaymentExtendedMetadata): proto.Message.PaymentExtendedMetadata;
             public static encode(m: proto.Message.IPaymentExtendedMetadata, w?: $protobuf.Writer): $protobuf.Writer;
             public static decode(r: ($protobuf.Reader|Uint8Array), l?: number): proto.Message.PaymentExtendedMetadata;
@@ -9097,18 +9621,24 @@ export namespace proto {
         interface IPaymentInviteMessage {
             serviceType?: (proto.Message.PaymentInviteMessage.ServiceType|null);
             expiryTimestamp?: (number|Long|null);
+<<<<<<< HEAD
             incentiveEligible?: (boolean|null);
             referralId?: (string|null);
             inviteType?: (proto.Message.PaymentInviteMessage.InviteType|null);
+=======
+>>>>>>> origin/main
         }
 
         class PaymentInviteMessage implements IPaymentInviteMessage {
             constructor(p?: proto.Message.IPaymentInviteMessage);
             public serviceType?: (proto.Message.PaymentInviteMessage.ServiceType|null);
             public expiryTimestamp?: (number|Long|null);
+<<<<<<< HEAD
             public incentiveEligible?: (boolean|null);
             public referralId?: (string|null);
             public inviteType?: (proto.Message.PaymentInviteMessage.InviteType|null);
+=======
+>>>>>>> origin/main
             public static create(properties?: proto.Message.IPaymentInviteMessage): proto.Message.PaymentInviteMessage;
             public static encode(m: proto.Message.IPaymentInviteMessage, w?: $protobuf.Writer): $protobuf.Writer;
             public static decode(r: ($protobuf.Reader|Uint8Array), l?: number): proto.Message.PaymentInviteMessage;
@@ -9120,11 +9650,14 @@ export namespace proto {
 
         namespace PaymentInviteMessage {
 
+<<<<<<< HEAD
             enum InviteType {
                 DEFAULT = 0,
                 MAPPER = 1
             }
 
+=======
+>>>>>>> origin/main
             enum ServiceType {
                 UNKNOWN = 0,
                 FBPAY = 1,
@@ -9212,6 +9745,7 @@ export namespace proto {
             }
         }
 
+<<<<<<< HEAD
         interface IPaymentReminderMessage {
             reminderId?: (string|null);
             instanceId?: (string|null);
@@ -9266,6 +9800,9 @@ export namespace proto {
 
         interface IPeerDataOperationRequestMessage {
             recentConversationsOnDemandRequest?: (proto.Message.PeerDataOperationRequestMessage.IRecentConversationsOnDemandRequest|null);
+=======
+        interface IPeerDataOperationRequestMessage {
+>>>>>>> origin/main
             peerDataOperationRequestType?: (proto.Message.PeerDataOperationRequestType|null);
             requestStickerReupload?: (proto.Message.PeerDataOperationRequestMessage.IRequestStickerReupload[]|null);
             requestUrlPreview?: (proto.Message.PeerDataOperationRequestMessage.IRequestUrlPreview[]|null);
@@ -9275,6 +9812,7 @@ export namespace proto {
             syncdCollectionFatalRecoveryRequest?: (proto.Message.PeerDataOperationRequestMessage.ISyncDCollectionFatalRecoveryRequest|null);
             historySyncChunkRetryRequest?: (proto.Message.PeerDataOperationRequestMessage.IHistorySyncChunkRetryRequest|null);
             galaxyFlowAction?: (proto.Message.PeerDataOperationRequestMessage.IGalaxyFlowAction|null);
+<<<<<<< HEAD
             companionCanonicalUserNonceFetchRequest?: (proto.Message.PeerDataOperationRequestMessage.ICompanionCanonicalUserNonceFetchRequest|null);
             bizBroadcastInsightsContactListRequest?: (proto.Message.PeerDataOperationRequestMessage.IBizBroadcastInsightsContactListRequest|null);
             bizBroadcastInsightsRefreshRequest?: (proto.Message.PeerDataOperationRequestMessage.IBizBroadcastInsightsRefreshRequest|null);
@@ -9282,6 +9820,11 @@ export namespace proto {
 
         class PeerDataOperationRequestMessage implements IPeerDataOperationRequestMessage {
             public recentConversationsOnDemandRequest?: (proto.Message.PeerDataOperationRequestMessage.IRecentConversationsOnDemandRequest|null);
+=======
+        }
+
+        class PeerDataOperationRequestMessage implements IPeerDataOperationRequestMessage {
+>>>>>>> origin/main
             constructor(p?: proto.Message.IPeerDataOperationRequestMessage);
             public peerDataOperationRequestType?: (proto.Message.PeerDataOperationRequestType|null);
             public requestStickerReupload: proto.Message.PeerDataOperationRequestMessage.IRequestStickerReupload[];
@@ -9292,9 +9835,12 @@ export namespace proto {
             public syncdCollectionFatalRecoveryRequest?: (proto.Message.PeerDataOperationRequestMessage.ISyncDCollectionFatalRecoveryRequest|null);
             public historySyncChunkRetryRequest?: (proto.Message.PeerDataOperationRequestMessage.IHistorySyncChunkRetryRequest|null);
             public galaxyFlowAction?: (proto.Message.PeerDataOperationRequestMessage.IGalaxyFlowAction|null);
+<<<<<<< HEAD
             public companionCanonicalUserNonceFetchRequest?: (proto.Message.PeerDataOperationRequestMessage.ICompanionCanonicalUserNonceFetchRequest|null);
             public bizBroadcastInsightsContactListRequest?: (proto.Message.PeerDataOperationRequestMessage.IBizBroadcastInsightsContactListRequest|null);
             public bizBroadcastInsightsRefreshRequest?: (proto.Message.PeerDataOperationRequestMessage.IBizBroadcastInsightsRefreshRequest|null);
+=======
+>>>>>>> origin/main
             public static create(properties?: proto.Message.IPeerDataOperationRequestMessage): proto.Message.PeerDataOperationRequestMessage;
             public static encode(m: proto.Message.IPeerDataOperationRequestMessage, w?: $protobuf.Writer): $protobuf.Writer;
             public static decode(r: ($protobuf.Reader|Uint8Array), l?: number): proto.Message.PeerDataOperationRequestMessage;
@@ -9305,6 +9851,7 @@ export namespace proto {
         }
 
         namespace PeerDataOperationRequestMessage {
+<<<<<<< HEAD
             interface IRecentConversationsOnDemandRequest {
                 conversationCount?: (number|null);
                 messagesPerConversation?: (number|null);
@@ -9374,18 +9921,26 @@ export namespace proto {
                 public toJSON(): { [k: string]: any };
                 public static getTypeUrl(typeUrlPrefix?: string): string;
             }
+=======
+>>>>>>> origin/main
 
             interface IFullHistorySyncOnDemandRequest {
                 requestMetadata?: (proto.Message.IFullHistorySyncOnDemandRequestMetadata|null);
                 historySyncConfig?: (proto.DeviceProps.IHistorySyncConfig|null);
+<<<<<<< HEAD
                 fullHistorySyncOnDemandConfig?: (proto.Message.IFullHistorySyncOnDemandConfig|null);
+=======
+>>>>>>> origin/main
             }
 
             class FullHistorySyncOnDemandRequest implements IFullHistorySyncOnDemandRequest {
                 constructor(p?: proto.Message.PeerDataOperationRequestMessage.IFullHistorySyncOnDemandRequest);
                 public requestMetadata?: (proto.Message.IFullHistorySyncOnDemandRequestMetadata|null);
                 public historySyncConfig?: (proto.DeviceProps.IHistorySyncConfig|null);
+<<<<<<< HEAD
                 public fullHistorySyncOnDemandConfig?: (proto.Message.IFullHistorySyncOnDemandConfig|null);
+=======
+>>>>>>> origin/main
                 public static create(properties?: proto.Message.PeerDataOperationRequestMessage.IFullHistorySyncOnDemandRequest): proto.Message.PeerDataOperationRequestMessage.FullHistorySyncOnDemandRequest;
                 public static encode(m: proto.Message.PeerDataOperationRequestMessage.IFullHistorySyncOnDemandRequest, w?: $protobuf.Writer): $protobuf.Writer;
                 public static decode(r: ($protobuf.Reader|Uint8Array), l?: number): proto.Message.PeerDataOperationRequestMessage.FullHistorySyncOnDemandRequest;
@@ -9399,8 +9954,11 @@ export namespace proto {
                 type?: (proto.Message.PeerDataOperationRequestMessage.GalaxyFlowAction.GalaxyFlowActionType|null);
                 flowId?: (string|null);
                 stanzaId?: (string|null);
+<<<<<<< HEAD
                 galaxyFlowDownloadRequestId?: (string|null);
                 agmId?: (string|null);
+=======
+>>>>>>> origin/main
             }
 
             class GalaxyFlowAction implements IGalaxyFlowAction {
@@ -9408,8 +9966,11 @@ export namespace proto {
                 public type?: (proto.Message.PeerDataOperationRequestMessage.GalaxyFlowAction.GalaxyFlowActionType|null);
                 public flowId?: (string|null);
                 public stanzaId?: (string|null);
+<<<<<<< HEAD
                 public galaxyFlowDownloadRequestId?: (string|null);
                 public agmId?: (string|null);
+=======
+>>>>>>> origin/main
                 public static create(properties?: proto.Message.PeerDataOperationRequestMessage.IGalaxyFlowAction): proto.Message.PeerDataOperationRequestMessage.GalaxyFlowAction;
                 public static encode(m: proto.Message.PeerDataOperationRequestMessage.IGalaxyFlowAction, w?: $protobuf.Writer): $protobuf.Writer;
                 public static decode(r: ($protobuf.Reader|Uint8Array), l?: number): proto.Message.PeerDataOperationRequestMessage.GalaxyFlowAction;
@@ -9422,8 +9983,12 @@ export namespace proto {
             namespace GalaxyFlowAction {
 
                 enum GalaxyFlowActionType {
+<<<<<<< HEAD
                     NOTIFY_LAUNCH = 1,
                     DOWNLOAD_RESPONSES = 2
+=======
+                    NOTIFY_LAUNCH = 1
+>>>>>>> origin/main
                 }
             }
 
@@ -9456,7 +10021,10 @@ export namespace proto {
                 onDemandMsgCount?: (number|null);
                 oldestMsgTimestampMs?: (number|Long|null);
                 accountLid?: (string|null);
+<<<<<<< HEAD
                 supportInlineResponse?: (boolean|null);
+=======
+>>>>>>> origin/main
             }
 
             class HistorySyncOnDemandRequest implements IHistorySyncOnDemandRequest {
@@ -9467,7 +10035,10 @@ export namespace proto {
                 public onDemandMsgCount?: (number|null);
                 public oldestMsgTimestampMs?: (number|Long|null);
                 public accountLid?: (string|null);
+<<<<<<< HEAD
                 public supportInlineResponse?: (boolean|null);
+=======
+>>>>>>> origin/main
                 public static create(properties?: proto.Message.PeerDataOperationRequestMessage.IHistorySyncOnDemandRequest): proto.Message.PeerDataOperationRequestMessage.HistorySyncOnDemandRequest;
                 public static encode(m: proto.Message.PeerDataOperationRequestMessage.IHistorySyncOnDemandRequest, w?: $protobuf.Writer): $protobuf.Writer;
                 public static decode(r: ($protobuf.Reader|Uint8Array), l?: number): proto.Message.PeerDataOperationRequestMessage.HistorySyncOnDemandRequest;
@@ -9569,7 +10140,10 @@ export namespace proto {
         namespace PeerDataOperationRequestResponseMessage {
 
             interface IPeerDataOperationResult {
+<<<<<<< HEAD
                 contactRefreshResponse?: (proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.IContactRefreshResponse|null);
+=======
+>>>>>>> origin/main
                 mediaUploadResult?: (proto.MediaRetryNotification.ResultType|null);
                 stickerMessage?: (proto.Message.IStickerMessage|null);
                 linkPreviewResponse?: (proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.ILinkPreviewResponse|null);
@@ -9580,12 +10154,18 @@ export namespace proto {
                 syncdSnapshotFatalRecoveryResponse?: (proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.ISyncDSnapshotFatalRecoveryResponse|null);
                 companionCanonicalUserNonceFetchRequestResponse?: (proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.ICompanionCanonicalUserNonceFetchResponse|null);
                 historySyncChunkRetryResponse?: (proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.IHistorySyncChunkRetryResponse|null);
+<<<<<<< HEAD
                 flowResponsesCsvBundle?: (proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.IFlowResponsesCsvBundle|null);
                 bizBroadcastInsightsContactListResponse?: (proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.IBizBroadcastInsightsContactListResponse|null);
             }
 
             class PeerDataOperationResult implements IPeerDataOperationResult {
                 public contactRefreshResponse?: (proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.IContactRefreshResponse|null);
+=======
+            }
+
+            class PeerDataOperationResult implements IPeerDataOperationResult {
+>>>>>>> origin/main
                 constructor(p?: proto.Message.PeerDataOperationRequestResponseMessage.IPeerDataOperationResult);
                 public mediaUploadResult?: (proto.MediaRetryNotification.ResultType|null);
                 public stickerMessage?: (proto.Message.IStickerMessage|null);
@@ -9597,8 +10177,11 @@ export namespace proto {
                 public syncdSnapshotFatalRecoveryResponse?: (proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.ISyncDSnapshotFatalRecoveryResponse|null);
                 public companionCanonicalUserNonceFetchRequestResponse?: (proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.ICompanionCanonicalUserNonceFetchResponse|null);
                 public historySyncChunkRetryResponse?: (proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.IHistorySyncChunkRetryResponse|null);
+<<<<<<< HEAD
                 public flowResponsesCsvBundle?: (proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.IFlowResponsesCsvBundle|null);
                 public bizBroadcastInsightsContactListResponse?: (proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.IBizBroadcastInsightsContactListResponse|null);
+=======
+>>>>>>> origin/main
                 public static create(properties?: proto.Message.PeerDataOperationRequestResponseMessage.IPeerDataOperationResult): proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult;
                 public static encode(m: proto.Message.PeerDataOperationRequestResponseMessage.IPeerDataOperationResult, w?: $protobuf.Writer): $protobuf.Writer;
                 public static decode(r: ($protobuf.Reader|Uint8Array), l?: number): proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult;
@@ -9609,6 +10192,7 @@ export namespace proto {
             }
 
             namespace PeerDataOperationResult {
+<<<<<<< HEAD
                 interface IContactRefreshResponse {
                     coveredRequestIds?: (string[]|null);
                     collectionVersion?: (number|Long|null);
@@ -9673,6 +10257,8 @@ export namespace proto {
                     public toJSON(): { [k: string]: any };
                     public static getTypeUrl(typeUrlPrefix?: string): string;
                 }
+=======
+>>>>>>> origin/main
 
                 interface ICompanionCanonicalUserNonceFetchResponse {
                     nonce?: (string|null);
@@ -9710,6 +10296,7 @@ export namespace proto {
                     public static getTypeUrl(typeUrlPrefix?: string): string;
                 }
 
+<<<<<<< HEAD
                 interface IFlowResponsesCsvBundle {
                     flowId?: (string|null);
                     galaxyFlowDownloadRequestId?: (string|null);
@@ -9744,6 +10331,8 @@ export namespace proto {
                     public static getTypeUrl(typeUrlPrefix?: string): string;
                 }
 
+=======
+>>>>>>> origin/main
                 interface IFullHistorySyncOnDemandRequestResponse {
                     requestMetadata?: (proto.Message.IFullHistorySyncOnDemandRequestMetadata|null);
                     responseCode?: (proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.FullHistorySyncOnDemandResponseCode|null);
@@ -9769,8 +10358,12 @@ export namespace proto {
                     GENERIC_ERROR = 3,
                     ERROR_REQUEST_ON_NON_SMB_PRIMARY = 4,
                     ERROR_HOSTED_DEVICE_NOT_CONNECTED = 5,
+<<<<<<< HEAD
                     ERROR_HOSTED_DEVICE_LOGIN_TIME_NOT_SET = 6,
                     ERROR_MULTI_PROVIDER_NOT_CONFIGURED = 7
+=======
+                    ERROR_HOSTED_DEVICE_LOGIN_TIME_NOT_SET = 6
+>>>>>>> origin/main
                 }
 
                 interface IHistorySyncChunkRetryResponse {
@@ -9869,18 +10462,24 @@ export namespace proto {
                     interface IPaymentLinkPreviewMetadata {
                         isBusinessVerified?: (boolean|null);
                         providerName?: (string|null);
+<<<<<<< HEAD
                         amount?: (string|null);
                         offset?: (string|null);
                         currency?: (string|null);
+=======
+>>>>>>> origin/main
                     }
 
                     class PaymentLinkPreviewMetadata implements IPaymentLinkPreviewMetadata {
                         constructor(p?: proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.LinkPreviewResponse.IPaymentLinkPreviewMetadata);
                         public isBusinessVerified?: (boolean|null);
                         public providerName?: (string|null);
+<<<<<<< HEAD
                         public amount?: (string|null);
                         public offset?: (string|null);
                         public currency?: (string|null);
+=======
+>>>>>>> origin/main
                         public static create(properties?: proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.LinkPreviewResponse.IPaymentLinkPreviewMetadata): proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.LinkPreviewResponse.PaymentLinkPreviewMetadata;
                         public static encode(m: proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.LinkPreviewResponse.IPaymentLinkPreviewMetadata, w?: $protobuf.Writer): $protobuf.Writer;
                         public static decode(r: ($protobuf.Reader|Uint8Array), l?: number): proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.LinkPreviewResponse.PaymentLinkPreviewMetadata;
@@ -9957,9 +10556,13 @@ export namespace proto {
             COMPANION_SYNCD_SNAPSHOT_FATAL_RECOVERY = 8,
             COMPANION_CANONICAL_USER_NONCE_FETCH = 9,
             HISTORY_SYNC_CHUNK_RETRY = 10,
+<<<<<<< HEAD
             GALAXY_FLOW_ACTION = 11,
             BUSINESS_BROADCAST_INSIGHTS_DELIVERED_TO = 12,
             BUSINESS_BROADCAST_INSIGHTS_REFRESH = 13
+=======
+            GALAXY_FLOW_ACTION = 11
+>>>>>>> origin/main
         }
 
         interface IPinInChatMessage {
@@ -10014,6 +10617,7 @@ export namespace proto {
             }
         }
 
+<<<<<<< HEAD
         interface IPollAddOptionMessage {
             pollCreationMessageKey?: (proto.IMessageKey|null);
             addOption?: (proto.Message.PollCreationMessage.IOption|null);
@@ -10034,6 +10638,8 @@ export namespace proto {
             public static getTypeUrl(typeUrlPrefix?: string): string;
         }
 
+=======
+>>>>>>> origin/main
         enum PollContentType {
             UNKNOWN = 0,
             TEXT = 1,
@@ -10049,9 +10655,12 @@ export namespace proto {
             pollContentType?: (proto.Message.PollContentType|null);
             pollType?: (proto.Message.PollType|null);
             correctAnswer?: (proto.Message.PollCreationMessage.IOption|null);
+<<<<<<< HEAD
             endTime?: (number|Long|null);
             hideParticipantName?: (boolean|null);
             allowAddOption?: (boolean|null);
+=======
+>>>>>>> origin/main
         }
 
         class PollCreationMessage implements IPollCreationMessage {
@@ -10064,9 +10673,12 @@ export namespace proto {
             public pollContentType?: (proto.Message.PollContentType|null);
             public pollType?: (proto.Message.PollType|null);
             public correctAnswer?: (proto.Message.PollCreationMessage.IOption|null);
+<<<<<<< HEAD
             public endTime?: (number|Long|null);
             public hideParticipantName?: (boolean|null);
             public allowAddOption?: (boolean|null);
+=======
+>>>>>>> origin/main
             public static create(properties?: proto.Message.IPollCreationMessage): proto.Message.PollCreationMessage;
             public static encode(m: proto.Message.IPollCreationMessage, w?: $protobuf.Writer): $protobuf.Writer;
             public static decode(r: ($protobuf.Reader|Uint8Array), l?: number): proto.Message.PollCreationMessage;
@@ -10186,14 +10798,20 @@ export namespace proto {
         }
 
         interface IPollUpdateMessageMetadata {
+<<<<<<< HEAD
             pollNameHash?: (Uint8Array|null);
             lastEditStanzaId?: (string|null);
+=======
+>>>>>>> origin/main
         }
 
         class PollUpdateMessageMetadata implements IPollUpdateMessageMetadata {
             constructor(p?: proto.Message.IPollUpdateMessageMetadata);
+<<<<<<< HEAD
             public pollNameHash?: (Uint8Array|null);
             public lastEditStanzaId?: (string|null);
+=======
+>>>>>>> origin/main
             public static create(properties?: proto.Message.IPollUpdateMessageMetadata): proto.Message.PollUpdateMessageMetadata;
             public static encode(m: proto.Message.IPollUpdateMessageMetadata, w?: $protobuf.Writer): $protobuf.Writer;
             public static decode(r: ($protobuf.Reader|Uint8Array), l?: number): proto.Message.PollUpdateMessageMetadata;
@@ -10307,12 +10925,15 @@ export namespace proto {
         }
 
         interface IProtocolMessage {
+<<<<<<< HEAD
             additionalPromptIds?: (string[]|null);
             sharedDeviceContactHashKeyShare?: (proto.Message.ISharedDeviceContactHashKeyShare|null);
             sharedDeviceContactHashKeyRequest?: (proto.Message.ISharedDeviceContactHashKeyRequest|null);
             acp2Setting?: (proto.IACP2Setting|null);
             markAsVerifiedAction?: (proto.Message.IMarkAsVerifiedAction|null);
             coexStateSync?: (proto.ICoexStateSync|null);
+=======
+>>>>>>> origin/main
             key?: (proto.IMessageKey|null);
             type?: (proto.Message.ProtocolMessage.Type|null);
             ephemeralExpiration?: (number|null);
@@ -10337,6 +10958,7 @@ export namespace proto {
             aiPsiMetadata?: (Uint8Array|null);
             aiQueryFanout?: (proto.IAIQueryFanout|null);
             memberLabel?: (proto.IMemberLabel|null);
+<<<<<<< HEAD
             aiMediaCollectionMessage?: (proto.IAIMediaCollectionMessage|null);
             afterReadDuration?: (number|null);
             chatThemeSetting?: (proto.Message.IChatThemeSetting|null);
@@ -10350,6 +10972,11 @@ export namespace proto {
             public acp2Setting?: (proto.IACP2Setting|null);
             public markAsVerifiedAction?: (proto.Message.IMarkAsVerifiedAction|null);
             public coexStateSync?: (proto.ICoexStateSync|null);
+=======
+        }
+
+        class ProtocolMessage implements IProtocolMessage {
+>>>>>>> origin/main
             constructor(p?: proto.Message.IProtocolMessage);
             public key?: (proto.IMessageKey|null);
             public type?: (proto.Message.ProtocolMessage.Type|null);
@@ -10375,10 +11002,13 @@ export namespace proto {
             public aiPsiMetadata?: (Uint8Array|null);
             public aiQueryFanout?: (proto.IAIQueryFanout|null);
             public memberLabel?: (proto.IMemberLabel|null);
+<<<<<<< HEAD
             public aiMediaCollectionMessage?: (proto.IAIMediaCollectionMessage|null);
             public afterReadDuration?: (number|null);
             public chatThemeSetting?: (proto.Message.IChatThemeSetting|null);
             public aiMetadataOperation?: (proto.IAIMetadataOperation|null);
+=======
+>>>>>>> origin/main
             public static create(properties?: proto.Message.IProtocolMessage): proto.Message.ProtocolMessage;
             public static encode(m: proto.Message.IProtocolMessage, w?: $protobuf.Writer): $protobuf.Writer;
             public static decode(r: ($protobuf.Reader|Uint8Array), l?: number): proto.Message.ProtocolMessage;
@@ -10416,11 +11046,15 @@ export namespace proto {
                 LIMIT_SHARING = 27,
                 AI_PSI_METADATA = 28,
                 AI_QUERY_FANOUT = 29,
+<<<<<<< HEAD
                 GROUP_MEMBER_LABEL_CHANGE = 30,
                 AI_MEDIA_COLLECTION_MESSAGE = 31,
                 MESSAGE_UNSCHEDULE = 32,
                 CHAT_THEME_SETTING = 34,
                 AI_METADATA_OPERATION = 35
+=======
+                GROUP_MEMBER_LABEL_CHANGE = 30
+>>>>>>> origin/main
             }
         }
 
@@ -10510,15 +11144,21 @@ export namespace proto {
 
         interface IRequestWelcomeMessageMetadata {
             localChatState?: (proto.Message.RequestWelcomeMessageMetadata.LocalChatState|null);
+<<<<<<< HEAD
             welcomeTrigger?: (proto.Message.RequestWelcomeMessageMetadata.WelcomeTrigger|null);
             botAgentMetadata?: (proto.IBotAgentMetadata|null);
+=======
+>>>>>>> origin/main
         }
 
         class RequestWelcomeMessageMetadata implements IRequestWelcomeMessageMetadata {
             constructor(p?: proto.Message.IRequestWelcomeMessageMetadata);
             public localChatState?: (proto.Message.RequestWelcomeMessageMetadata.LocalChatState|null);
+<<<<<<< HEAD
             public welcomeTrigger?: (proto.Message.RequestWelcomeMessageMetadata.WelcomeTrigger|null);
             public botAgentMetadata?: (proto.IBotAgentMetadata|null);
+=======
+>>>>>>> origin/main
             public static create(properties?: proto.Message.IRequestWelcomeMessageMetadata): proto.Message.RequestWelcomeMessageMetadata;
             public static encode(m: proto.Message.IRequestWelcomeMessageMetadata, w?: $protobuf.Writer): $protobuf.Writer;
             public static decode(r: ($protobuf.Reader|Uint8Array), l?: number): proto.Message.RequestWelcomeMessageMetadata;
@@ -10534,6 +11174,7 @@ export namespace proto {
                 EMPTY = 0,
                 NON_EMPTY = 1
             }
+<<<<<<< HEAD
 
             enum WelcomeTrigger {
                 CHAT_OPEN = 0,
@@ -10664,6 +11305,8 @@ export namespace proto {
             public static toObject(m: proto.Message.RootSecretDistributeMessage, o?: $protobuf.IConversionOptions): { [k: string]: any };
             public toJSON(): { [k: string]: any };
             public static getTypeUrl(typeUrlPrefix?: string): string;
+=======
+>>>>>>> origin/main
         }
 
         interface IScheduledCallCreationMessage {
@@ -10726,7 +11369,10 @@ export namespace proto {
             encPayload?: (Uint8Array|null);
             encIv?: (Uint8Array|null);
             secretEncType?: (proto.Message.SecretEncryptedMessage.SecretEncType|null);
+<<<<<<< HEAD
             remoteKeyId?: (string|null);
+=======
+>>>>>>> origin/main
         }
 
         class SecretEncryptedMessage implements ISecretEncryptedMessage {
@@ -10735,7 +11381,10 @@ export namespace proto {
             public encPayload?: (Uint8Array|null);
             public encIv?: (Uint8Array|null);
             public secretEncType?: (proto.Message.SecretEncryptedMessage.SecretEncType|null);
+<<<<<<< HEAD
             public remoteKeyId?: (string|null);
+=======
+>>>>>>> origin/main
             public static create(properties?: proto.Message.ISecretEncryptedMessage): proto.Message.SecretEncryptedMessage;
             public static encode(m: proto.Message.ISecretEncryptedMessage, w?: $protobuf.Writer): $protobuf.Writer;
             public static decode(r: ($protobuf.Reader|Uint8Array), l?: number): proto.Message.SecretEncryptedMessage;
@@ -10750,10 +11399,14 @@ export namespace proto {
             enum SecretEncType {
                 UNKNOWN = 0,
                 EVENT_EDIT = 1,
+<<<<<<< HEAD
                 MESSAGE_EDIT = 2,
                 MESSAGE_SCHEDULE = 3,
                 POLL_EDIT = 4,
                 POLL_ADD_OPTION = 5
+=======
+                MESSAGE_EDIT = 2
+>>>>>>> origin/main
             }
         }
 
@@ -10797,6 +11450,7 @@ export namespace proto {
             public static getTypeUrl(typeUrlPrefix?: string): string;
         }
 
+<<<<<<< HEAD
         interface ISplitPaymentMessage {
             splitId?: (string|null);
             totalAmount?: (proto.IMoney|null);
@@ -10853,6 +11507,8 @@ export namespace proto {
             }
         }
 
+=======
+>>>>>>> origin/main
         interface IStatusNotificationMessage {
             responseMessageKey?: (proto.IMessageKey|null);
             originalMessageKey?: (proto.IMessageKey|null);
@@ -10959,7 +11615,10 @@ export namespace proto {
         }
 
         interface IStickerMessage {
+<<<<<<< HEAD
             audioMessage?: (proto.Message.IAudioMessage|null);
+=======
+>>>>>>> origin/main
             url?: (string|null);
             fileSha256?: (Uint8Array|null);
             fileEncSha256?: (Uint8Array|null);
@@ -10980,12 +11639,19 @@ export namespace proto {
             isAiSticker?: (boolean|null);
             isLottie?: (boolean|null);
             accessibilityLabel?: (string|null);
+<<<<<<< HEAD
             premium?: (number|null);
             emojis?: (string|null);
         }
 
         class StickerMessage implements IStickerMessage {
             public audioMessage?: (proto.Message.IAudioMessage|null);
+=======
+            mediaKeyDomain?: (proto.Message.MediaKeyDomain|null);
+        }
+
+        class StickerMessage implements IStickerMessage {
+>>>>>>> origin/main
             constructor(p?: proto.Message.IStickerMessage);
             public url?: (string|null);
             public fileSha256?: (Uint8Array|null);
@@ -11007,8 +11673,12 @@ export namespace proto {
             public isAiSticker?: (boolean|null);
             public isLottie?: (boolean|null);
             public accessibilityLabel?: (string|null);
+<<<<<<< HEAD
             public premium?: (number|null);
             public emojis?: (string|null);
+=======
+            public mediaKeyDomain?: (proto.Message.MediaKeyDomain|null);
+>>>>>>> origin/main
             public static create(properties?: proto.Message.IStickerMessage): proto.Message.StickerMessage;
             public static encode(m: proto.Message.IStickerMessage, w?: $protobuf.Writer): $protobuf.Writer;
             public static decode(r: ($protobuf.Reader|Uint8Array), l?: number): proto.Message.StickerMessage;
@@ -11085,7 +11755,10 @@ export namespace proto {
                 accessibilityLabel?: (string|null);
                 isLottie?: (boolean|null);
                 mimetype?: (string|null);
+<<<<<<< HEAD
                 premium?: (number|null);
+=======
+>>>>>>> origin/main
             }
 
             class Sticker implements ISticker {
@@ -11096,7 +11769,10 @@ export namespace proto {
                 public accessibilityLabel?: (string|null);
                 public isLottie?: (boolean|null);
                 public mimetype?: (string|null);
+<<<<<<< HEAD
                 public premium?: (number|null);
+=======
+>>>>>>> origin/main
                 public static create(properties?: proto.Message.StickerPackMessage.ISticker): proto.Message.StickerPackMessage.Sticker;
                 public static encode(m: proto.Message.StickerPackMessage.ISticker, w?: $protobuf.Writer): $protobuf.Writer;
                 public static decode(r: ($protobuf.Reader|Uint8Array), l?: number): proto.Message.StickerPackMessage.Sticker;
@@ -11292,8 +11968,11 @@ export namespace proto {
         }
 
         interface IVideoMessage {
+<<<<<<< HEAD
             smartThumbnailTs?: (number|Long|null);
             dashManifestUrl?: (string|null);
+=======
+>>>>>>> origin/main
             url?: (string|null);
             mimetype?: (string|null);
             fileSha256?: (Uint8Array|null);
@@ -11324,11 +12003,18 @@ export namespace proto {
             motionPhotoPresentationOffsetMs?: (number|Long|null);
             metadataUrl?: (string|null);
             videoSourceType?: (proto.Message.VideoMessage.VideoSourceType|null);
+<<<<<<< HEAD
         }
 
         class VideoMessage implements IVideoMessage {
             public smartThumbnailTs?: (number|Long|null);
             public dashManifestUrl?: (string|null);
+=======
+            mediaKeyDomain?: (proto.Message.MediaKeyDomain|null);
+        }
+
+        class VideoMessage implements IVideoMessage {
+>>>>>>> origin/main
             constructor(p?: proto.Message.IVideoMessage);
             public url?: (string|null);
             public mimetype?: (string|null);
@@ -11360,6 +12046,10 @@ export namespace proto {
             public motionPhotoPresentationOffsetMs?: (number|Long|null);
             public metadataUrl?: (string|null);
             public videoSourceType?: (proto.Message.VideoMessage.VideoSourceType|null);
+<<<<<<< HEAD
+=======
+            public mediaKeyDomain?: (proto.Message.MediaKeyDomain|null);
+>>>>>>> origin/main
             public static create(properties?: proto.Message.IVideoMessage): proto.Message.VideoMessage;
             public static encode(m: proto.Message.IVideoMessage, w?: $protobuf.Writer): $protobuf.Writer;
             public static decode(r: ($protobuf.Reader|Uint8Array), l?: number): proto.Message.VideoMessage;
@@ -11486,17 +12176,24 @@ export namespace proto {
             STATUS_QUESTION = 16,
             STATUS_ADD_YOURS_DIWALI = 17,
             STATUS_REACTION = 18,
+<<<<<<< HEAD
             HEVC_VIDEO_DUAL_UPLOAD = 19,
             POLL_ADD_OPTION = 20
+=======
+            HEVC_VIDEO_DUAL_UPLOAD = 19
+>>>>>>> origin/main
         }
     }
 
     interface IMessageContextInfo {
+<<<<<<< HEAD
         lightE2Ee?: (boolean|null);
         acp2Setting?: (proto.IACP2Setting|null);
         teeContextAnchorMessageId?: (string|null);
         accountEncryptionAttestation?: (proto.INonE2EEAttestation|null);
         associatedPrimaryIdentityKey?: (Uint8Array|null);
+=======
+>>>>>>> origin/main
         deviceListMetadata?: (proto.IDeviceListMetadata|null);
         deviceListMetadataVersion?: (number|null);
         messageSecret?: (Uint8Array|null);
@@ -11513,6 +12210,7 @@ export namespace proto {
         limitSharingV2?: (proto.ILimitSharing|null);
         threadId?: (proto.IThreadID[]|null);
         weblinkRenderConfig?: (proto.WebLinkRenderConfig|null);
+<<<<<<< HEAD
         teeBotMetadata?: (Uint8Array|null);
     }
 
@@ -11522,6 +12220,11 @@ export namespace proto {
         public teeContextAnchorMessageId?: (string|null);
         public accountEncryptionAttestation?: (proto.INonE2EEAttestation|null);
         public associatedPrimaryIdentityKey?: (Uint8Array|null);
+=======
+    }
+
+    class MessageContextInfo implements IMessageContextInfo {
+>>>>>>> origin/main
         constructor(p?: proto.IMessageContextInfo);
         public deviceListMetadata?: (proto.IDeviceListMetadata|null);
         public deviceListMetadataVersion?: (number|null);
@@ -11539,7 +12242,10 @@ export namespace proto {
         public limitSharingV2?: (proto.ILimitSharing|null);
         public threadId: proto.IThreadID[];
         public weblinkRenderConfig?: (proto.WebLinkRenderConfig|null);
+<<<<<<< HEAD
         public teeBotMetadata?: (Uint8Array|null);
+=======
+>>>>>>> origin/main
         public static create(properties?: proto.IMessageContextInfo): proto.MessageContextInfo;
         public static encode(m: proto.IMessageContextInfo, w?: $protobuf.Writer): $protobuf.Writer;
         public static decode(r: ($protobuf.Reader|Uint8Array), l?: number): proto.MessageContextInfo;
@@ -11620,10 +12326,13 @@ export namespace proto {
     }
 
     interface IMsgOpaqueData {
+<<<<<<< HEAD
         pollAddedOptionName?: (string|null);
         musicData?: (proto.MsgOpaqueData.IMusicData|null);
         qrUrl?: (string|null);
         mediaPngThumbnail?: (string|null);
+=======
+>>>>>>> origin/main
         body?: (string|null);
         caption?: (string|null);
         lng?: (number|null);
@@ -11667,6 +12376,7 @@ export namespace proto {
         eventIsScheduledCall?: (boolean|null);
         eventExtraGuestsAllowed?: (boolean|null);
         plainProtobufBytes?: (Uint8Array|null);
+<<<<<<< HEAD
         quarantineExtractedText?: (string|null);
         pollEndTime?: (number|Long|null);
         pollHideVoterNames?: (boolean|null);
@@ -11686,6 +12396,11 @@ export namespace proto {
         public musicData?: (proto.MsgOpaqueData.IMusicData|null);
         public qrUrl?: (string|null);
         public mediaPngThumbnail?: (string|null);
+=======
+    }
+
+    class MsgOpaqueData implements IMsgOpaqueData {
+>>>>>>> origin/main
         constructor(p?: proto.IMsgOpaqueData);
         public body?: (string|null);
         public caption?: (string|null);
@@ -11730,6 +12445,7 @@ export namespace proto {
         public eventIsScheduledCall?: (boolean|null);
         public eventExtraGuestsAllowed?: (boolean|null);
         public plainProtobufBytes?: (Uint8Array|null);
+<<<<<<< HEAD
         public quarantineExtractedText?: (string|null);
         public pollEndTime?: (number|Long|null);
         public pollHideVoterNames?: (boolean|null);
@@ -11742,6 +12458,8 @@ export namespace proto {
         public sharableEventInviteIsCanceled?: (boolean|null);
         public sharableEventInviteJpegThumbnail?: (Uint8Array|null);
         public sharableEventInviteCallLink?: (string|null);
+=======
+>>>>>>> origin/main
         public static create(properties?: proto.IMsgOpaqueData): proto.MsgOpaqueData;
         public static encode(m: proto.IMsgOpaqueData, w?: $protobuf.Writer): $protobuf.Writer;
         public static decode(r: ($protobuf.Reader|Uint8Array), l?: number): proto.MsgOpaqueData;
@@ -11752,6 +12470,7 @@ export namespace proto {
     }
 
     namespace MsgOpaqueData {
+<<<<<<< HEAD
         interface IMusicData {
             musicContentMediaId?: (string|null);
             songId?: (string|null);
@@ -11821,6 +12540,8 @@ export namespace proto {
         }
 
 
+=======
+>>>>>>> origin/main
 
         interface IEventLocation {
             degreesLatitude?: (number|null);
@@ -11855,17 +12576,23 @@ export namespace proto {
         }
 
         interface IPollOption {
+<<<<<<< HEAD
             localId?: (number|null);
             addOptionMsgT?: (number|null);
             addOptionMsgKey?: (string|null);
+=======
+>>>>>>> origin/main
             name?: (string|null);
             hash?: (string|null);
         }
 
         class PollOption implements IPollOption {
+<<<<<<< HEAD
             public localId?: (number|null);
             public addOptionMsgT?: (number|null);
             public addOptionMsgKey?: (string|null);
+=======
+>>>>>>> origin/main
             constructor(p?: proto.MsgOpaqueData.IPollOption);
             public name?: (string|null);
             public hash?: (string|null);
@@ -12008,6 +12735,7 @@ export namespace proto {
         NEWSLETTER_SAVED_INTERESTS_ACTION = 75,
         AI_THREAD_RENAME_ACTION = 76,
         INTERACTIVE_MESSAGE_ACTION = 77,
+<<<<<<< HEAD
         SETTINGS_SYNC_ACTION = 78,
         OUT_CONTACT_ACTION = 79,
         NCT_SALT_SYNC_ACTION = 80,
@@ -12023,6 +12751,10 @@ export namespace proto {
         SHARE_OWN_PN = 10001,
         BUSINESS_BROADCAST_ACTION = 10002,
         AI_THREAD_DELETE_ACTION = 10003
+=======
+        SHARE_OWN_PN = 10001,
+        BUSINESS_BROADCAST_ACTION = 10002
+>>>>>>> origin/main
     }
 
     interface INoiseCertificate {
@@ -12496,6 +13228,7 @@ export namespace proto {
     }
 
     interface IPollAdditionalMetadata {
+<<<<<<< HEAD
         originalOptions?: (proto.Message.PollCreationMessage.IOption[]|null);
         pollInvalidated?: (boolean|null);
         pollNameHashHistory?: (proto.PollAdditionalMetadata.IPollNameHashHistoryEntry[]|null);
@@ -12506,6 +13239,14 @@ export namespace proto {
         constructor(p?: proto.IPollAdditionalMetadata);
         public pollInvalidated?: (boolean|null);
         public pollNameHashHistory: proto.PollAdditionalMetadata.IPollNameHashHistoryEntry[];
+=======
+        pollInvalidated?: (boolean|null);
+    }
+
+    class PollAdditionalMetadata implements IPollAdditionalMetadata {
+        constructor(p?: proto.IPollAdditionalMetadata);
+        public pollInvalidated?: (boolean|null);
+>>>>>>> origin/main
         public static create(properties?: proto.IPollAdditionalMetadata): proto.PollAdditionalMetadata;
         public static encode(m: proto.IPollAdditionalMetadata, w?: $protobuf.Writer): $protobuf.Writer;
         public static decode(r: ($protobuf.Reader|Uint8Array), l?: number): proto.PollAdditionalMetadata;
@@ -12515,6 +13256,7 @@ export namespace proto {
         public static getTypeUrl(typeUrlPrefix?: string): string;
     }
 
+<<<<<<< HEAD
     namespace PollAdditionalMetadata {
 
         interface IPollNameHashHistoryEntry {
@@ -12536,6 +13278,8 @@ export namespace proto {
         }
     }
 
+=======
+>>>>>>> origin/main
     interface IPollEncValue {
         encPayload?: (Uint8Array|null);
         encIv?: (Uint8Array|null);
@@ -12560,7 +13304,10 @@ export namespace proto {
         senderTimestampMs?: (number|Long|null);
         serverTimestampMs?: (number|Long|null);
         unread?: (boolean|null);
+<<<<<<< HEAD
         metadata?: (proto.Message.IPollUpdateMessageMetadata|null);
+=======
+>>>>>>> origin/main
     }
 
     class PollUpdate implements IPollUpdate {
@@ -12570,7 +13317,10 @@ export namespace proto {
         public senderTimestampMs?: (number|Long|null);
         public serverTimestampMs?: (number|Long|null);
         public unread?: (boolean|null);
+<<<<<<< HEAD
         public metadata?: (proto.Message.IPollUpdateMessageMetadata|null);
+=======
+>>>>>>> origin/main
         public static create(properties?: proto.IPollUpdate): proto.PollUpdate;
         public static encode(m: proto.IPollUpdate, w?: $protobuf.Writer): $protobuf.Writer;
         public static decode(r: ($protobuf.Reader|Uint8Array), l?: number): proto.PollUpdate;
@@ -12601,8 +13351,11 @@ export namespace proto {
     }
 
     interface IPreKeySignalMessage {
+<<<<<<< HEAD
         kyberPreKeyId?: (number|null);
         kyberCiphertext?: (Uint8Array|null);
+=======
+>>>>>>> origin/main
         registrationId?: (number|null);
         preKeyId?: (number|null);
         signedPreKeyId?: (number|null);
@@ -12612,8 +13365,11 @@ export namespace proto {
     }
 
     class PreKeySignalMessage implements IPreKeySignalMessage {
+<<<<<<< HEAD
         public kyberPreKeyId?: (number|null);
         public kyberCiphertext?: (Uint8Array|null);
+=======
+>>>>>>> origin/main
         constructor(p?: proto.IPreKeySignalMessage);
         public registrationId?: (number|null);
         public preKeyId?: (number|null);
@@ -12846,6 +13602,7 @@ export namespace proto {
         public static getTypeUrl(typeUrlPrefix?: string): string;
     }
 
+<<<<<<< HEAD
     interface IBotHistoryShareMetadata {
         participantsMetadata?: (proto.IBotGroupParticipantMetadata[]|null);
     }
@@ -13171,11 +13928,17 @@ export namespace proto {
 
     interface IReportingTokenInfo {
         reportingTagTimestamp?: (number|Long|null);
+=======
+    interface IReportingTokenInfo {
+>>>>>>> origin/main
         reportingTag?: (Uint8Array|null);
     }
 
     class ReportingTokenInfo implements IReportingTokenInfo {
+<<<<<<< HEAD
         public reportingTagTimestamp?: (number|Long|null);
+=======
+>>>>>>> origin/main
         constructor(p?: proto.IReportingTokenInfo);
         public reportingTag?: (Uint8Array|null);
         public static create(properties?: proto.IReportingTokenInfo): proto.ReportingTokenInfo;
@@ -13187,6 +13950,7 @@ export namespace proto {
         public static getTypeUrl(typeUrlPrefix?: string): string;
     }
 
+<<<<<<< HEAD
     interface IScheduledMessageMetadata {
         revealKeyId?: (string|null);
         revealKey?: (Uint8Array|null);
@@ -13207,6 +13971,8 @@ export namespace proto {
         public static getTypeUrl(typeUrlPrefix?: string): string;
     }
 
+=======
+>>>>>>> origin/main
     interface ISenderKeyDistributionMessage {
         id?: (number|null);
         iteration?: (number|null);
@@ -13496,16 +14262,22 @@ export namespace proto {
         }
 
         interface IPendingPreKey {
+<<<<<<< HEAD
             kyberPreKeyId?: (number|null);
             kyberCiphertext?: (Uint8Array|null);
+=======
+>>>>>>> origin/main
             preKeyId?: (number|null);
             signedPreKeyId?: (number|null);
             baseKey?: (Uint8Array|null);
         }
 
         class PendingPreKey implements IPendingPreKey {
+<<<<<<< HEAD
             public kyberPreKeyId?: (number|null);
             public kyberCiphertext?: (Uint8Array|null);
+=======
+>>>>>>> origin/main
             constructor(p?: proto.SessionStructure.IPendingPreKey);
             public preKeyId?: (number|null);
             public signedPreKeyId?: (number|null);
@@ -13683,9 +14455,13 @@ export namespace proto {
                 THREADS = 7,
                 APPLE_MUSIC = 8,
                 SHARECHAT = 9,
+<<<<<<< HEAD
                 GOOGLE_PHOTOS = 10,
                 SOUNDCLOUD = 11,
                 SHAZAM = 12
+=======
+                GOOGLE_PHOTOS = 10
+>>>>>>> origin/main
             }
         }
 
@@ -13817,10 +14593,14 @@ export namespace proto {
             GROUP_STATUS = 5,
             RL_ATTRIBUTION = 6,
             AI_CREATED = 7,
+<<<<<<< HEAD
             LAYOUTS = 8,
             NEWSLETTER_STATUS = 9,
             STATUS_CLOSE_SHARING = 10,
             PAID_PARTNERSHIP = 11
+=======
+            LAYOUTS = 8
+>>>>>>> origin/main
         }
     }
 
@@ -13923,6 +14703,7 @@ export namespace proto {
     }
 
     interface ISyncActionValue {
+<<<<<<< HEAD
         communityNestingStateAction?: (proto.SyncActionValue.ICommunityNestingStateAction|null);
         sharedDeviceSecretAction?: (proto.SyncActionValue.ISharedDeviceSecretAction|null);
         bbProPendingCustomerBaseAction?: (proto.SyncActionValue.IBBProPendingCustomerBaseAction|null);
@@ -13934,6 +14715,8 @@ export namespace proto {
         sharedDeviceAllowlistAction?: (proto.SyncActionValue.ISharedDeviceAllowlistAction|null);
         contactManagerMetadataAction?: (proto.SyncActionValue.IContactManagerMetadataAction|null);
         businessFolderActivationAction?: (proto.SyncActionValue.IBusinessFolderActivationAction|null);
+=======
+>>>>>>> origin/main
         timestamp?: (number|Long|null);
         starAction?: (proto.SyncActionValue.IStarAction|null);
         contactAction?: (proto.SyncActionValue.IContactAction|null);
@@ -13992,6 +14775,10 @@ export namespace proto {
         ctwaPerCustomerDataSharingAction?: (proto.SyncActionValue.ICtwaPerCustomerDataSharingAction|null);
         paymentTosAction?: (proto.SyncActionValue.IPaymentTosAction|null);
         privacySettingChannelsPersonalisedRecommendationAction?: (proto.SyncActionValue.IPrivacySettingChannelsPersonalisedRecommendationAction|null);
+<<<<<<< HEAD
+=======
+        businessBroadcastAssociationAction?: (proto.SyncActionValue.IBusinessBroadcastAssociationAction|null);
+>>>>>>> origin/main
         detectedOutcomesStatusAction?: (proto.SyncActionValue.IDetectedOutcomesStatusAction|null);
         maibaAiFeaturesControlAction?: (proto.SyncActionValue.IMaibaAIFeaturesControlAction|null);
         businessBroadcastListAction?: (proto.SyncActionValue.IBusinessBroadcastListAction|null);
@@ -14002,6 +14789,7 @@ export namespace proto {
         newsletterSavedInterestsAction?: (proto.SyncActionValue.INewsletterSavedInterestsAction|null);
         aiThreadRenameAction?: (proto.SyncActionValue.IAiThreadRenameAction|null);
         interactiveMessageAction?: (proto.SyncActionValue.IInteractiveMessageAction|null);
+<<<<<<< HEAD
         settingsSyncAction?: (proto.SyncActionValue.ISettingsSyncAction|null);
         outContactAction?: (proto.SyncActionValue.IOutContactAction|null);
         nctSaltSyncAction?: (proto.SyncActionValue.INctSaltSyncAction|null);
@@ -14028,6 +14816,11 @@ export namespace proto {
         public sharedDeviceAllowlistAction?: (proto.SyncActionValue.ISharedDeviceAllowlistAction|null);
         public contactManagerMetadataAction?: (proto.SyncActionValue.IContactManagerMetadataAction|null);
         public businessFolderActivationAction?: (proto.SyncActionValue.IBusinessFolderActivationAction|null);
+=======
+    }
+
+    class SyncActionValue implements ISyncActionValue {
+>>>>>>> origin/main
         constructor(p?: proto.ISyncActionValue);
         public timestamp?: (number|Long|null);
         public starAction?: (proto.SyncActionValue.IStarAction|null);
@@ -14087,6 +14880,10 @@ export namespace proto {
         public ctwaPerCustomerDataSharingAction?: (proto.SyncActionValue.ICtwaPerCustomerDataSharingAction|null);
         public paymentTosAction?: (proto.SyncActionValue.IPaymentTosAction|null);
         public privacySettingChannelsPersonalisedRecommendationAction?: (proto.SyncActionValue.IPrivacySettingChannelsPersonalisedRecommendationAction|null);
+<<<<<<< HEAD
+=======
+        public businessBroadcastAssociationAction?: (proto.SyncActionValue.IBusinessBroadcastAssociationAction|null);
+>>>>>>> origin/main
         public detectedOutcomesStatusAction?: (proto.SyncActionValue.IDetectedOutcomesStatusAction|null);
         public maibaAiFeaturesControlAction?: (proto.SyncActionValue.IMaibaAIFeaturesControlAction|null);
         public businessBroadcastListAction?: (proto.SyncActionValue.IBusinessBroadcastListAction|null);
@@ -14097,6 +14894,7 @@ export namespace proto {
         public newsletterSavedInterestsAction?: (proto.SyncActionValue.INewsletterSavedInterestsAction|null);
         public aiThreadRenameAction?: (proto.SyncActionValue.IAiThreadRenameAction|null);
         public interactiveMessageAction?: (proto.SyncActionValue.IInteractiveMessageAction|null);
+<<<<<<< HEAD
         public settingsSyncAction?: (proto.SyncActionValue.ISettingsSyncAction|null);
         public outContactAction?: (proto.SyncActionValue.IOutContactAction|null);
         public nctSaltSyncAction?: (proto.SyncActionValue.INctSaltSyncAction|null);
@@ -14109,6 +14907,8 @@ export namespace proto {
         public bizAiSettingsNudgeAction?: (proto.SyncActionValue.IBizAISettingsNudgeAction|null);
         public coexV2VersionAction?: (proto.SyncActionValue.ICoexV2VersionAction|null);
         public wasaRootSecretAction?: (proto.SyncActionValue.IWASARootSecretAction|null);
+=======
+>>>>>>> origin/main
         public static create(properties?: proto.ISyncActionValue): proto.SyncActionValue;
         public static encode(m: proto.ISyncActionValue, w?: $protobuf.Writer): $protobuf.Writer;
         public static decode(r: ($protobuf.Reader|Uint8Array), l?: number): proto.SyncActionValue;
@@ -14119,6 +14919,7 @@ export namespace proto {
     }
 
     namespace SyncActionValue {
+<<<<<<< HEAD
         interface ISharedDeviceSecretAction {
             secret?: (Uint8Array|null);
             ttlMs?: (number|Long|null);
@@ -14306,13 +15107,23 @@ export namespace proto {
         interface IAgentAction {
             name?: (string|null);
             deviceId?: (number|null);
+=======
+
+        interface IAgentAction {
+            name?: (string|null);
+            deviceID?: (number|null);
+>>>>>>> origin/main
             isDeleted?: (boolean|null);
         }
 
         class AgentAction implements IAgentAction {
             constructor(p?: proto.SyncActionValue.IAgentAction);
             public name?: (string|null);
+<<<<<<< HEAD
             public deviceId?: (number|null);
+=======
+            public deviceID?: (number|null);
+>>>>>>> origin/main
             public isDeleted?: (boolean|null);
             public static create(properties?: proto.SyncActionValue.IAgentAction): proto.SyncActionValue.AgentAction;
             public static encode(m: proto.SyncActionValue.IAgentAction, w?: $protobuf.Writer): $protobuf.Writer;
@@ -14373,6 +15184,7 @@ export namespace proto {
             public static getTypeUrl(typeUrlPrefix?: string): string;
         }
 
+<<<<<<< HEAD
         interface IAutoOrganizeBusinessChatSetting {
             autoOrganize?: (boolean|null);
         }
@@ -14389,6 +15201,8 @@ export namespace proto {
             public static getTypeUrl(typeUrlPrefix?: string): string;
         }
 
+=======
+>>>>>>> origin/main
         interface IAvatarUpdatedAction {
             eventType?: (proto.SyncActionValue.AvatarUpdatedAction.AvatarEventType|null);
             recentAvatarStickers?: (proto.SyncActionValue.IStickerAction[]|null);
@@ -14416,6 +15230,7 @@ export namespace proto {
             }
         }
 
+<<<<<<< HEAD
         interface IBizAISettingsNudgeAction {
             category?: (proto.SyncActionValue.BizAISettingsNudgeAction.BizAISettingsCategory|null);
             version?: (number|Long|null);
@@ -14448,6 +15263,8 @@ export namespace proto {
             }
         }
 
+=======
+>>>>>>> origin/main
         interface IBotWelcomeRequestAction {
             isSent?: (boolean|null);
         }
@@ -14498,6 +15315,7 @@ export namespace proto {
             public static getTypeUrl(typeUrlPrefix?: string): string;
         }
 
+<<<<<<< HEAD
         interface IBusinessBroadcastCampaignAction {
             bbProStatus?: (number|null);
             customAudienceFbid?: (string|null);
@@ -14577,12 +15395,24 @@ export namespace proto {
 
         class BusinessBroadcastListAction implements IBusinessBroadcastListAction {
             public customAudienceFbid?: (string|null);
+=======
+        interface IBusinessBroadcastListAction {
+            deleted?: (boolean|null);
+            participants?: (proto.SyncActionValue.IBroadcastListParticipant[]|null);
+            listName?: (string|null);
+        }
+
+        class BusinessBroadcastListAction implements IBusinessBroadcastListAction {
+>>>>>>> origin/main
             constructor(p?: proto.SyncActionValue.IBusinessBroadcastListAction);
             public deleted?: (boolean|null);
             public participants: proto.SyncActionValue.IBroadcastListParticipant[];
             public listName?: (string|null);
+<<<<<<< HEAD
             public labelIds: string[];
             public audienceExpression?: (string|null);
+=======
+>>>>>>> origin/main
             public static create(properties?: proto.SyncActionValue.IBusinessBroadcastListAction): proto.SyncActionValue.BusinessBroadcastListAction;
             public static encode(m: proto.SyncActionValue.IBusinessBroadcastListAction, w?: $protobuf.Writer): $protobuf.Writer;
             public static decode(r: ($protobuf.Reader|Uint8Array), l?: number): proto.SyncActionValue.BusinessBroadcastListAction;
@@ -14609,12 +15439,20 @@ export namespace proto {
         }
 
         interface IChatAssignmentAction {
+<<<<<<< HEAD
             deviceAgentId?: (string|null);
+=======
+            deviceAgentID?: (string|null);
+>>>>>>> origin/main
         }
 
         class ChatAssignmentAction implements IChatAssignmentAction {
             constructor(p?: proto.SyncActionValue.IChatAssignmentAction);
+<<<<<<< HEAD
             public deviceAgentId?: (string|null);
+=======
+            public deviceAgentID?: (string|null);
+>>>>>>> origin/main
             public static create(properties?: proto.SyncActionValue.IChatAssignmentAction): proto.SyncActionValue.ChatAssignmentAction;
             public static encode(m: proto.SyncActionValue.IChatAssignmentAction, w?: $protobuf.Writer): $protobuf.Writer;
             public static decode(r: ($protobuf.Reader|Uint8Array), l?: number): proto.SyncActionValue.ChatAssignmentAction;
@@ -14656,6 +15494,7 @@ export namespace proto {
             public static getTypeUrl(typeUrlPrefix?: string): string;
         }
 
+<<<<<<< HEAD
         interface ICoexV2VersionAction {
             version?: (number|Long|null);
         }
@@ -14674,6 +15513,9 @@ export namespace proto {
 
         interface IContactAction {
             birthday?: (string|null);
+=======
+        interface IContactAction {
+>>>>>>> origin/main
             fullName?: (string|null);
             firstName?: (string|null);
             lidJid?: (string|null);
@@ -14683,7 +15525,10 @@ export namespace proto {
         }
 
         class ContactAction implements IContactAction {
+<<<<<<< HEAD
             public birthday?: (string|null);
+=======
+>>>>>>> origin/main
             constructor(p?: proto.SyncActionValue.IContactAction);
             public fullName?: (string|null);
             public firstName?: (string|null);
@@ -14772,6 +15617,7 @@ export namespace proto {
             public static getTypeUrl(typeUrlPrefix?: string): string;
         }
 
+<<<<<<< HEAD
         interface ICustomerDataAction {
             chatJid?: (string|null);
             contactType?: (number|null);
@@ -14808,6 +15654,8 @@ export namespace proto {
             public static getTypeUrl(typeUrlPrefix?: string): string;
         }
 
+=======
+>>>>>>> origin/main
         interface IDeleteChatAction {
             messageRange?: (proto.SyncActionValue.ISyncActionMessageRange|null);
         }
@@ -14929,13 +15777,19 @@ export namespace proto {
 
         interface IInteractiveMessageAction {
             type?: (proto.SyncActionValue.InteractiveMessageAction.InteractiveMessageActionMode|null);
+<<<<<<< HEAD
             agmId?: (string|null);
+=======
+>>>>>>> origin/main
         }
 
         class InteractiveMessageAction implements IInteractiveMessageAction {
             constructor(p?: proto.SyncActionValue.IInteractiveMessageAction);
             public type: proto.SyncActionValue.InteractiveMessageAction.InteractiveMessageActionMode;
+<<<<<<< HEAD
             public agmId?: (string|null);
+=======
+>>>>>>> origin/main
             public static create(properties?: proto.SyncActionValue.IInteractiveMessageAction): proto.SyncActionValue.InteractiveMessageAction;
             public static encode(m: proto.SyncActionValue.IInteractiveMessageAction, w?: $protobuf.Writer): $protobuf.Writer;
             public static decode(r: ($protobuf.Reader|Uint8Array), l?: number): proto.SyncActionValue.InteractiveMessageAction;
@@ -14970,13 +15824,19 @@ export namespace proto {
 
         interface ILabelAssociationAction {
             labeled?: (boolean|null);
+<<<<<<< HEAD
             modelMetaData?: (string|null);
+=======
+>>>>>>> origin/main
         }
 
         class LabelAssociationAction implements ILabelAssociationAction {
             constructor(p?: proto.SyncActionValue.ILabelAssociationAction);
             public labeled?: (boolean|null);
+<<<<<<< HEAD
             public modelMetaData?: (string|null);
+=======
+>>>>>>> origin/main
             public static create(properties?: proto.SyncActionValue.ILabelAssociationAction): proto.SyncActionValue.LabelAssociationAction;
             public static encode(m: proto.SyncActionValue.ILabelAssociationAction, w?: $protobuf.Writer): $protobuf.Writer;
             public static decode(r: ($protobuf.Reader|Uint8Array), l?: number): proto.SyncActionValue.LabelAssociationAction;
@@ -15030,6 +15890,7 @@ export namespace proto {
                 COMMUNITY = 6,
                 SERVER_ASSIGNED = 7,
                 DRAFTED = 8,
+<<<<<<< HEAD
                 AI_HANDOFF = 9,
                 CHANNELS = 10,
                 AI_RESPONDING = 11,
@@ -15037,6 +15898,9 @@ export namespace proto {
                 LOCKED = 13,
                 INVITES = 14,
                 THIRD_PARTY = 15
+=======
+                AI_HANDOFF = 9
+>>>>>>> origin/main
             }
         }
 
@@ -15057,14 +15921,20 @@ export namespace proto {
         }
 
         interface ILidContactAction {
+<<<<<<< HEAD
             birthday?: (string|null);
+=======
+>>>>>>> origin/main
             fullName?: (string|null);
             firstName?: (string|null);
             username?: (string|null);
         }
 
         class LidContactAction implements ILidContactAction {
+<<<<<<< HEAD
             public birthday?: (string|null);
+=======
+>>>>>>> origin/main
             constructor(p?: proto.SyncActionValue.ILidContactAction);
             public fullName?: (string|null);
             public firstName?: (string|null);
@@ -15112,13 +15982,19 @@ export namespace proto {
 
         interface IMaibaAIFeaturesControlAction {
             aiFeatureStatus?: (proto.SyncActionValue.MaibaAIFeaturesControlAction.MaibaAIFeatureStatus|null);
+<<<<<<< HEAD
             aiReplyMode?: (proto.SyncActionValue.MaibaAIFeaturesControlAction.MaibaAIReplyMode|null);
+=======
+>>>>>>> origin/main
         }
 
         class MaibaAIFeaturesControlAction implements IMaibaAIFeaturesControlAction {
             constructor(p?: proto.SyncActionValue.IMaibaAIFeaturesControlAction);
             public aiFeatureStatus?: (proto.SyncActionValue.MaibaAIFeaturesControlAction.MaibaAIFeatureStatus|null);
+<<<<<<< HEAD
             public aiReplyMode?: (proto.SyncActionValue.MaibaAIFeaturesControlAction.MaibaAIReplyMode|null);
+=======
+>>>>>>> origin/main
             public static create(properties?: proto.SyncActionValue.IMaibaAIFeaturesControlAction): proto.SyncActionValue.MaibaAIFeaturesControlAction;
             public static encode(m: proto.SyncActionValue.IMaibaAIFeaturesControlAction, w?: $protobuf.Writer): $protobuf.Writer;
             public static decode(r: ($protobuf.Reader|Uint8Array), l?: number): proto.SyncActionValue.MaibaAIFeaturesControlAction;
@@ -15135,12 +16011,15 @@ export namespace proto {
                 ENABLED_HAS_LEARNING = 1,
                 DISABLED = 2
             }
+<<<<<<< HEAD
 
             enum MaibaAIReplyMode {
                 MUTED = 0,
                 AI_AGENT = 1,
                 SUGGESTIONS = 2
             }
+=======
+>>>>>>> origin/main
         }
 
         interface IMarkChatAsReadAction {
@@ -15264,7 +16143,10 @@ export namespace proto {
             muted?: (boolean|null);
             muteEndTimestamp?: (number|Long|null);
             autoMuted?: (boolean|null);
+<<<<<<< HEAD
             muteEveryoneMentionEndTimestamp?: (number|Long|null);
+=======
+>>>>>>> origin/main
         }
 
         class MuteAction implements IMuteAction {
@@ -15272,7 +16154,10 @@ export namespace proto {
             public muted?: (boolean|null);
             public muteEndTimestamp?: (number|Long|null);
             public autoMuted?: (boolean|null);
+<<<<<<< HEAD
             public muteEveryoneMentionEndTimestamp?: (number|Long|null);
+=======
+>>>>>>> origin/main
             public static create(properties?: proto.SyncActionValue.IMuteAction): proto.SyncActionValue.MuteAction;
             public static encode(m: proto.SyncActionValue.IMuteAction, w?: $protobuf.Writer): $protobuf.Writer;
             public static decode(r: ($protobuf.Reader|Uint8Array), l?: number): proto.SyncActionValue.MuteAction;
@@ -15282,6 +16167,7 @@ export namespace proto {
             public static getTypeUrl(typeUrlPrefix?: string): string;
         }
 
+<<<<<<< HEAD
         interface INctSaltSyncAction {
             salt?: (Uint8Array|null);
         }
@@ -15298,6 +16184,8 @@ export namespace proto {
             public static getTypeUrl(typeUrlPrefix?: string): string;
         }
 
+=======
+>>>>>>> origin/main
         interface INewsletterSavedInterestsAction {
             newsletterSavedInterests?: (string|null);
         }
@@ -15388,6 +16276,7 @@ export namespace proto {
             public static getTypeUrl(typeUrlPrefix?: string): string;
         }
 
+<<<<<<< HEAD
         interface IOutContactAction {
             fullName?: (string|null);
             firstName?: (string|null);
@@ -15406,6 +16295,8 @@ export namespace proto {
             public static getTypeUrl(typeUrlPrefix?: string): string;
         }
 
+=======
+>>>>>>> origin/main
         interface IPaymentInfoAction {
             cpi?: (string|null);
         }
@@ -15606,7 +16497,10 @@ export namespace proto {
             keywords?: (string[]|null);
             count?: (number|null);
             deleted?: (boolean|null);
+<<<<<<< HEAD
             associatedLabelIds?: (string[]|null);
+=======
+>>>>>>> origin/main
         }
 
         class QuickReplyAction implements IQuickReplyAction {
@@ -15616,7 +16510,10 @@ export namespace proto {
             public keywords: string[];
             public count?: (number|null);
             public deleted?: (boolean|null);
+<<<<<<< HEAD
             public associatedLabelIds: string[];
+=======
+>>>>>>> origin/main
             public static create(properties?: proto.SyncActionValue.IQuickReplyAction): proto.SyncActionValue.QuickReplyAction;
             public static encode(m: proto.SyncActionValue.IQuickReplyAction, w?: $protobuf.Writer): $protobuf.Writer;
             public static decode(r: ($protobuf.Reader|Uint8Array), l?: number): proto.SyncActionValue.QuickReplyAction;
@@ -15658,6 +16555,7 @@ export namespace proto {
             public static getTypeUrl(typeUrlPrefix?: string): string;
         }
 
+<<<<<<< HEAD
         interface ISettingsSyncAction {
             stockWallpaperImageId?: (string|null);
             startAtLogin?: (boolean|null);
@@ -15801,6 +16699,8 @@ export namespace proto {
             }
         }
 
+=======
+>>>>>>> origin/main
         interface IStarAction {
             starred?: (boolean|null);
         }
@@ -15836,20 +16736,26 @@ export namespace proto {
         interface IStatusPrivacyAction {
             mode?: (proto.SyncActionValue.StatusPrivacyAction.StatusDistributionMode|null);
             userJid?: (string[]|null);
+<<<<<<< HEAD
             shareToFb?: (boolean|null);
             shareToIg?: (boolean|null);
             customLists?: (proto.SyncActionValue.StatusPrivacyAction.ICustomList[]|null);
             modes?: (proto.SyncActionValue.StatusPrivacyAction.StatusDistributionMode[]|null);
+=======
+>>>>>>> origin/main
         }
 
         class StatusPrivacyAction implements IStatusPrivacyAction {
             constructor(p?: proto.SyncActionValue.IStatusPrivacyAction);
             public mode?: (proto.SyncActionValue.StatusPrivacyAction.StatusDistributionMode|null);
             public userJid: string[];
+<<<<<<< HEAD
             public shareToFb?: (boolean|null);
             public shareToIg?: (boolean|null);
             public customLists: proto.SyncActionValue.StatusPrivacyAction.ICustomList[];
             public modes: proto.SyncActionValue.StatusPrivacyAction.StatusDistributionMode[];
+=======
+>>>>>>> origin/main
             public static create(properties?: proto.SyncActionValue.IStatusPrivacyAction): proto.SyncActionValue.StatusPrivacyAction;
             public static encode(m: proto.SyncActionValue.IStatusPrivacyAction, w?: $protobuf.Writer): $protobuf.Writer;
             public static decode(r: ($protobuf.Reader|Uint8Array), l?: number): proto.SyncActionValue.StatusPrivacyAction;
@@ -15861,6 +16767,7 @@ export namespace proto {
 
         namespace StatusPrivacyAction {
 
+<<<<<<< HEAD
             interface ICustomList {
                 listId?: (string|null);
                 name?: (string|null);
@@ -15885,12 +16792,18 @@ export namespace proto {
                 public static getTypeUrl(typeUrlPrefix?: string): string;
             }
 
+=======
+>>>>>>> origin/main
             enum StatusDistributionMode {
                 ALLOW_LIST = 0,
                 DENY_LIST = 1,
                 CONTACTS = 2,
+<<<<<<< HEAD
                 CLOSE_FRIENDS = 3,
                 CUSTOM_LIST = 4
+=======
+                CLOSE_FRIENDS = 3
+>>>>>>> origin/main
             }
         }
 
@@ -15954,6 +16867,7 @@ export namespace proto {
             public static getTypeUrl(typeUrlPrefix?: string): string;
         }
 
+<<<<<<< HEAD
         interface ISubscriptionsSyncV2Action {
             subscriptions?: (proto.SyncActionValue.SubscriptionsSyncV2Action.ISubscriptionInfo[]|null);
             paidFeature?: (proto.SyncActionValue.SubscriptionsSyncV2Action.IPaidFeature[]|null);
@@ -16027,6 +16941,8 @@ export namespace proto {
             }
         }
 
+=======
+>>>>>>> origin/main
         interface ISyncActionMessage {
             key?: (proto.IMessageKey|null);
             timestamp?: (number|Long|null);
@@ -16065,6 +16981,7 @@ export namespace proto {
             public static getTypeUrl(typeUrlPrefix?: string): string;
         }
 
+<<<<<<< HEAD
         interface IThreadPinAction {
             pinned?: (boolean|null);
         }
@@ -16081,6 +16998,8 @@ export namespace proto {
             public static getTypeUrl(typeUrlPrefix?: string): string;
         }
 
+=======
+>>>>>>> origin/main
         interface ITimeFormatAction {
             isTwentyFourHourFormatEnabled?: (boolean|null);
         }
@@ -16169,6 +17088,7 @@ export namespace proto {
             }
         }
 
+<<<<<<< HEAD
         interface IWASARootSecretAction {
             secrets?: (proto.SyncActionValue.WASARootSecretAction.IRootSecretEntry[]|null);
         }
@@ -16210,6 +17130,8 @@ export namespace proto {
             }
         }
 
+=======
+>>>>>>> origin/main
         interface IWaffleAccountLinkStateAction {
             linkState?: (proto.SyncActionValue.WaffleAccountLinkStateAction.AccountLinkState|null);
         }
@@ -16734,14 +17656,20 @@ export namespace proto {
     interface IWallpaperSettings {
         filename?: (string|null);
         opacity?: (number|null);
+<<<<<<< HEAD
         isGenAi?: (boolean|null);
+=======
+>>>>>>> origin/main
     }
 
     class WallpaperSettings implements IWallpaperSettings {
         constructor(p?: proto.IWallpaperSettings);
         public filename?: (string|null);
         public opacity?: (number|null);
+<<<<<<< HEAD
         public isGenAi?: (boolean|null);
+=======
+>>>>>>> origin/main
         public static create(properties?: proto.IWallpaperSettings): proto.WallpaperSettings;
         public static encode(m: proto.IWallpaperSettings, w?: $protobuf.Writer): $protobuf.Writer;
         public static decode(r: ($protobuf.Reader|Uint8Array), l?: number): proto.WallpaperSettings;
@@ -16871,7 +17799,10 @@ export namespace proto {
     }
 
     interface IWebMessageInfo {
+<<<<<<< HEAD
         eventInviteAdditionalMetadata?: (proto.IEventInviteAdditionalMetadata|null);
+=======
+>>>>>>> origin/main
         key?: (proto.IMessageKey|null);
         message?: (proto.IMessage|null);
         messageTimestamp?: (number|Long|null);
@@ -16938,6 +17869,7 @@ export namespace proto {
         groupHistoryBundleInfo?: (proto.IGroupHistoryBundleInfo|null);
         interactiveMessageAdditionalMetadata?: (proto.IInteractiveMessageAdditionalMetadata|null);
         quarantinedMessage?: (proto.IQuarantinedMessage|null);
+<<<<<<< HEAD
         nonJidMentions?: (number|null);
         hsmTag?: (string|null);
         ephemeralExpirationTimestamp?: (number|Long|null);
@@ -16948,6 +17880,11 @@ export namespace proto {
 
     class WebMessageInfo implements IWebMessageInfo {
         public eventInviteAdditionalMetadata?: (proto.IEventInviteAdditionalMetadata|null);
+=======
+    }
+
+    class WebMessageInfo implements IWebMessageInfo {
+>>>>>>> origin/main
         constructor(p?: proto.IWebMessageInfo);
         public key?: (proto.IMessageKey|null);
         public message?: (proto.IMessage|null);
@@ -17015,12 +17952,15 @@ export namespace proto {
         public groupHistoryBundleInfo?: (proto.IGroupHistoryBundleInfo|null);
         public interactiveMessageAdditionalMetadata?: (proto.IInteractiveMessageAdditionalMetadata|null);
         public quarantinedMessage?: (proto.IQuarantinedMessage|null);
+<<<<<<< HEAD
         public nonJidMentions?: (number|null);
         public hsmTag?: (string|null);
         public ephemeralExpirationTimestamp?: (number|Long|null);
         public scheduledMessageMetadata?: (proto.IScheduledMessageMetadata|null);
         public decisionId?: (string|null);
         public decisionSources: string[];
+=======
+>>>>>>> origin/main
         public static create(properties?: proto.IWebMessageInfo): proto.WebMessageInfo;
         public static encode(m: proto.IWebMessageInfo, w?: $protobuf.Writer): $protobuf.Writer;
         public static decode(r: ($protobuf.Reader|Uint8Array), l?: number): proto.WebMessageInfo;
@@ -17270,11 +18210,15 @@ export namespace proto {
             BIZ_AUTOMATICALLY_LABELED_CHAT_SYSTEM_MESSAGE = 218,
             PHONE_NUMBER_HIDING_CHAT_DEPRECATED_MESSAGE = 219,
             QUARANTINED_MESSAGE = 220,
+<<<<<<< HEAD
             GROUP_MEMBER_SHARE_GROUP_HISTORY_MODE = 221,
             GROUP_OPEN_BOT_ADDED = 222,
             GROUP_TEE_BOT_ADDED = 223,
             CONTACT_INFO = 224,
             SCHEDULED_MESSAGE_CREATED = 225
+=======
+            GROUP_MEMBER_SHARE_GROUP_HISTORY_MODE = 221
+>>>>>>> origin/main
         }
     }
 

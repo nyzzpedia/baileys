@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 /* Elaina Baileys maintained distribution. Upstream notices and license are preserved in LICENSE and NOTICE.md. */
 export function makeLibSignalRepository(auth: any, logger: any, pnToLIDFunc: any): {
     decryptGroupMessage({ group, authorJid, msg }: {
@@ -53,3 +54,9 @@ export function makeLibSignalRepository(auth: any, logger: any, pnToLIDFunc: any
     migrateSession(fromJid: any, toJid: any): Promise<any>;
 };
 import { LIDMappingStore } from './lid-mapping.js';
+=======
+import type { LIDMapping, SignalAuthState } from '../Types/index.js';
+import type { SignalRepositoryWithLIDStore } from '../Types/Signal.js';
+import type { ILogger } from '../Utils/logger.js';
+export declare function makeLibSignalRepository(auth: SignalAuthState, logger: ILogger, pnToLIDFunc?: (jids: string[]) => Promise<LIDMapping[] | undefined>): SignalRepositoryWithLIDStore;
+>>>>>>> origin/main

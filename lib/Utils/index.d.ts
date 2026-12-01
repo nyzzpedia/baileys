@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 /* Elaina Baileys maintained distribution. Upstream notices and license are preserved in LICENSE and NOTICE.md. */
 export * from "./generics.js";
 export * from "./decode-wa-message.js";
@@ -43,3 +44,28 @@ export * from "./native-flow.js";
 export * from "./html-app.js";
 export * from "./html-multiplayer.js";
 export * from "./optional-media.js";
+=======
+export * from './generics.js';
+export * from './decode-wa-message.js';
+export * from './messages.js';
+export * from './messages-media.js';
+export * from './validate-connection.js';
+export * from './crypto.js';
+export * from './signal.js';
+export * from './noise-handler.js';
+export * from './history.js';
+export * from './chat-utils.js';
+export * from './lt-hash.js';
+export * from './auth-utils.js';
+export * from './use-multi-file-auth-state.js';
+export * from './link-preview.js';
+export * from './event-buffer.js';
+export * from './process-message.js';
+export * from './message-retry-manager.js';
+export * from './browser-utils.js';
+export * from './companion-reg-client-utils.js';
+export * from './identity-change-handler.js';
+export * from './stanza-ack.js';
+
+export * from './baileys-event-stream.js';
+>>>>>>> origin/main
